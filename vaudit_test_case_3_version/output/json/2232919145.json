@@ -1,0 +1,4345 @@
+{
+    "metadata": {
+        "Bank Name": "Indian Bank",
+        "Account Holder Name": "Account Type Account Number",
+        "Account Number": "2232919145",
+        "page_count": 185,
+        "source_files": [
+            "BBWPB4137K-BANK STATEMENT - INDIAN BANK.pdf"
+        ]
+    },
+    "transactions": [
+        {
+            "date": "01 Apr 2024",
+            "description": "ACCOUNT DETAILS Account Holder Name S  BHUVANESWARI Account Type Savings Account Number 719936873 Customer's Address NO 85 S1, ASTALAKSHMI NAGAR, , VARADHARAJAPURA M, Mannivakkam, 4TH STREET MANIMANGALAM ROAD, Branch Name TAMBARAM EAST IFSC IDIB000T004 Account Currency INR ACCOUNT SUMMARY Opening Balance Total Credits Total Debits Ending Balance ACCOUNT ACTIVITY Date Transaction Details Debits Credits Balance 01 Apr 2024 TRANSFER TO 89634001060 Txn Amt. Charges..00/NEFT/IOBA/IDI BH24092147681  /Cable Sarava/. /BRANCH : MUMBAI FORT - 02 Apr 2024 CASH DEP/TAMBARAM EAST /Deposit by SELF /BRANCH :  TAMBARAM EAST -",
+            "credit": 0.0,
+            "debit": 250000.0,
+            "balance": 817246.68
+        },
+        {
+            "date": "03 Apr 2024",
+            "description": "CASH DEP/VANDIYUR/Deposit by SELF  /BRANCH : VANDIYUR -",
+            "credit": 0.0,
+            "debit": 250000.0,
+            "balance": 1067246.68
+        },
+        {
+            "date": "12 Apr 2024",
+            "description": "TRANSFER TO 89634001060 Txn Charges..00/NEFT/KVBL/ID IBH24103159993 /Karthickkvbl/. /BRANCH : MUMBAI FORT - 15 Apr 2024 WITHDRAWAL TRANSFER TRANSFER TO 977432509Transfer 97743Tveli /BRANCH : CORE BANKING DATA CENTRE - 17 Apr 2024 /  /XXXXX //UPI/410886594224/MN03 7A167156574/BRANCH : ATM SERVICE BRANCH - 18 Apr 2024 TRANSFER FROM 97157001062 /IMPS/P2A/410913753913/ /payment/KARTHIKEYAN/B RANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 100000.0,
+            "balance": 910135.68
+        },
+        {
+            "date": "18 Apr 2024",
+            "description": "HDFC0000240/APPLE MEDIA SERVICES/XXXXX56987/a ppleservices.bdsi@hdfcban k/UPI/410989671481/Mand ate Refund Test  /BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 75.0,
+            "balance": 910210.68
+        },
+        {
+            "date": "19 Apr 2024",
+            "description": "KVBL0001192/KARTHIKEY AN M /XXXXX73572/karthickmano garan87@okhdfcbank/UPI/4 11034070781/Mathi sir payment /BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 20000.0,
+            "balance": 930210.68
+        },
+        {
+            "date": "19 Apr 2024",
+            "description": "/  /XXXXX //UPI/411093747735/18993 190476 /BRANCH :  ATM SERVICE BRANCH - 20 Apr 2024 /  /XXXXX //UPI/411197011425/15822 554316 /BRANCH :  ATM SERVICE BRANCH - 21 Apr 2024 TRANSFER FROM 97157001062 /IMPS/P2A/411211877894/ /payment/KARTHIKEYAN/B RANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 50000.0,
+            "balance": 979812.68
+        },
+        {
+            "date": "22 Apr 2024",
+            "description": "TRANSFER FROM 97157001062 /IMPS/P2A/411316927088/ /payment/KARTHIKEYAN/B RANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 50000.0,
+            "balance": 1029812.68
+        },
+        {
+            "date": "23 Apr 2024",
+            "description": "WITHDRAWAL TRANSFER TRANSFER TO 977432509Transfer 97743Monthly Expenses /BRANCH :  CORE BANKING DATA CENTRE - 23 Apr 2024 WITHDRAWAL TRANSFER TRANSFER TO 6307198524/ ONLINE TRANSFER / Monthly Expenses /BRANCH : CORE BANKING DATA CENTRE - 23 Apr 2024 TRANSFER TO 89634001060 Txn Charges..00/NEFT/ICIC/IDI BH24114401035  /Almighty Ani/. /BRANCH :  MUMBAI FORT - 23 Apr 2024 TRANSFER FROM 97157001062 -",
+            "credit": 0.0,
+            "debit": 30000.0,
+            "balance": 951812.68
+        },
+        {
+            "date": "25 Apr 2024",
+            "description": "TRANSFER TO 89634001060 Txn Charges..00/NEFT/KVBL/ID IBH24116237617 /Karthickkvbl/. /BRANCH : MUMBAI FORT - 26 Apr 2024 TRANSFER FROM 94967000127 NEFT/SBIN/SBIN42411723 4065  /Mr PRABHU SU/ /BRANCH :  MUMBAI FORT -",
+            "credit": 0.0,
+            "debit": 20000.0,
+            "balance": 946812.68
+        },
+        {
+            "date": "26 Apr 2024",
+            "description": "/  /XXXXX //UPI/411744855253/AMZM IDAWafeYiLaFVltx /BRANCH :  ATM SERVICE BRANCH - 26 Apr 2024 TRANSFER FROM 97157001062 /IMPS/P2A/411717132111/ /payment/KARTHIKEYAN/B RANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 150000.0,
+            "balance": 1096513.68
+        },
+        {
+            "date": "29 Apr 2024",
+            "description": "WITHDRAWAL TRANSFER TRANSFER TO 7620156656  PAPL- EMI/BRANCH : TAMBARAM EAST - 30 Apr 2024 TRANSFER FROM 97157001062 /IMPS/P2A/412108293711/ /pay/KARTHIKEYAN /BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 150000.0,
+            "balance": 984551.68
+        },
+        {
+            "date": "08 May 2024",
+            "description": "CASH DEP/TAMBARAM EAST /Deposit by SELF /BRANCH :  TAMBARAM EAST -",
+            "credit": 0.0,
+            "debit": 300000.0,
+            "balance": 736751.68
+        },
+        {
+            "date": "09 May 2024",
+            "description": "TRANSFER TO 89634001060 Txn Charges..00/NEFT/DBSS/ID IBH24130351176  /Chit Selvi  /. /BRANCH : MUMBAI FORT - 10 May 2024 WITHDRAWAL TRANSFER TRANSFER TO 7739436345  Transfer 77394IPL tickts  /BRANCH : CORE BANKING DATA CENTRE - 10 May 2024 CASH DEP/TAMBARAM EAST /Deposit by SELF /BRANCH :  TAMBARAM EAST -",
+            "credit": 0.0,
+            "debit": 400000.0,
+            "balance": 1029451.68
+        },
+        {
+            "date": "10 May 2024",
+            "description": "KVBL0001192/KARTHIKEY AN M /XXXXX73572/karthickmano garan87@okhdfcbank/UPI/4 13155601593/payment return /BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 22000.0,
+            "balance": 1051451.68
+        },
+        {
+            "date": "10 May 2024",
+            "description": "UBIN0576964/GOPI N /XXXXX41341/gopi221994 @okaxis /UPI/413125393779/UPI/BR ANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 30000.0,
+            "balance": 1049451.68
+        },
+        {
+            "date": "11 May 2024",
+            "description": "WITHDRAWAL TRANSFER TRANSFER TO 7739436345  Transfer 77394Tickets  /BRANCH : CORE BANKING DATA CENTRE - 12 May 2024 WITHDRAWAL TRANSFER TRANSFER TO 977432509Transfer 97743Tveli /BRANCH : CORE BANKING DATA CENTRE - 14 May 2024 WITHDRAWAL TRANSFER TRANSFER TO 7739436345  Transfer 77394Personal /BRANCH : CORE BANKING DATA CENTRE - 15 May 2024 TRANSFER FROM 97157001062/IMPS/P2A/41 3523071698/ /pay/KARTHIKEYAN/BRAN CH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 60000.0,
+            "balance": 1045851.68
+        },
+        {
+            "date": "17 May 2024",
+            "description": "KVBL0001192/KARTHIKEY AN M /XXXXX73572/karthickmano garan87@okhdfcbank/UPI/4 13850923873/return/BRAN CH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 15000.0,
+            "balance": 1032251.68
+        },
+        {
+            "date": "19 May 2024",
+            "description": "WITHDRAWAL TRANSFER TRANSFER TO 7739436345  Transfer 77394SM hardware /BRANCH :  CORE BANKING DATA CENTRE - 19 May 2024 /  /XXXXX //UPI/414092235459/18993 190476 /BRANCH :  ATM SERVICE BRANCH - 20 May 2024 TRANSFER TO 89634001060 Txn Charges..00/NEFT/ICIC/IDI BH24141406878  /Almighty Ani/. /BRANCH :  MUMBAI FORT - 20 May 2024 WITHDRAWAL TRANSFER TRANSFER TO 7739436345  Transfer 77394For dog  /BRANCH : CORE BANKING DATA CENTRE - 20 May 2024 BY TRANSFER TRANSFER FROM 7739436345MOBILE TRANSFER  /BRANCH : CORE BANKING DATA CENTRE -",
+            "credit": 0.0,
+            "debit": 85000.0,
+            "balance": 986052.68
+        },
+        {
+            "date": "24 May 2024",
+            "description": "ATM_AMC_Charges000000 00000098014/BULK CHARGES  / - 25 May 2024 WITHDRAWAL TRANSFER TRANSFER TO 977432509Transfer 97743Monthly Expenses /BRANCH :  CORE BANKING DATA CENTRE - 25 May 2024 WITHDRAWAL TRANSFER TRANSFER TO 977432509Transfer 97743Monthly Expenses /BRANCH :  CORE BANKING DATA CENTRE - 25 May 2024 WITHDRAWAL TRANSFER TRANSFER TO 6307198524/ ONLINE TRANSFER / Personal/BRANCH :  CORE BANKING DATA CENTRE - 25 May 2024 TRANSFER TO 89634001060 Txn Charges..00/NEFT/FDRL/ID IBH24146101925 /Bhuvaneswari/. /BRANCH : MUMBAI FORT - 25 May 2024 TRANSFER FROM 97157001062 /IMPS/P2A/414612584663/ /site payment/KARTHIKEY/BRA NCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 200000.0,
+            "balance": 975499.68
+        },
+        {
+            "date": "26 May 2024",
+            "description": "/  /XXXXX //UPI/414753825457/AMZM IDAWafeYiLaFVltx /BRANCH :  ATM SERVICE BRANCH - 27 May 2024 TRANSFER TO 89634001060 Txn Amt. Charges..00/NEFT/SBIN/IDI BH24148160310  /Sakkim/. /BRANCH :  MUMBAI FORT - 29 May 2024 WITHDRAWAL TRANSFER TRANSFER TO 977432509Transfer 97743Birthday gift /BRANCH :  CORE BANKING DATA CENTRE - 29 May 2024 WITHDRAWAL TRANSFER TRANSFER TO 7620156656  PAPL- EMI/BRANCH : TAMBARAM EAST - 29 May 2024 TRANSFER TO 89634001060 Txn Charges..00/NEFT/DBSS/ID IBH24150402168  /Chit Selvi  /. /BRANCH : MUMBAI FORT - 29 May 2024 WITHDRAWAL TRANSFER TRANSFER TO 7739436345  Transfer 77394Groceries/BRANCH : CORE BANKING DATA CENTRE - 31 May 2024 CASH DEP/TAMBARAM EAST /Deposit by SELF /BRANCH :  TAMBARAM EAST -",
+            "credit": 0.0,
+            "debit": 300000.0,
+            "balance": 996238.68
+        },
+        {
+            "date": "01 Jun 2024",
+            "description": "WITHDRAWAL TRANSFER TRANSFER TO 6307198524/ ONLINE TRANSFER / Salary /BRANCH :  CORE BANKING DATA CENTRE - 01 Jun 2024 TRANSFER TO 89634001060 Txn Amt. Charges..00/NEFT/IOBA/IDI BH24153354825  /Cable Sarava/. /BRANCH : MUMBAI FORT - 03 Jun 2024 WITHDRAWAL TRANSFER TRANSFER TO 7739436345  Transfer 77394Oil for sir /BRANCH : CORE BANKING DATA CENTRE - 04 Jun 2024 WITHDRAWAL TRANSFER TRANSFER TO 7739436345  Transfer 77394MKS/BRANCH : CORE BANKING DATA CENTRE - 06 Jun 2024 CASH DEP/VANDIYUR/Deposit by SELF  /BRANCH : VANDIYUR -",
+            "credit": 0.0,
+            "debit": 100000.0,
+            "balance": 861238.68
+        },
+        {
+            "date": "10 Jun 2024",
+            "description": "WITHDRAWAL TRANSFER TRANSFER TO 6307198524/ ONLINE TRANSFER / Loan Repayment/BRANCH : CORE BANKING DATA CENTRE - 12 Jun 2024 TRANSFER TO 89634001060 Txn Charges..00/NEFT/ICIC/IDI BH24164216297  /Almighty Ani/. /BRANCH :  MUMBAI FORT - 14 Jun 2024 TRANSFER FROM 97157001062 /IMPS/P2A/416614661241/ /chit payment/KARTHIKEY/BRA NCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 150000.0,
+            "balance": 411179.68
+        },
+        {
+            "date": "16 Jun 2024",
+            "description": "TRANSFER FROM 97157001062 /IMPS/P2A/416815762652/ /pay/KARTHIKEYAN /BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 100000.0,
+            "balance": 511179.68
+        },
+        {
+            "date": "16 Jun 2024",
+            "description": "TRANSFER TO 89634001060 Txn Amt. Charges..00/NEFT/DBSS/ID IBH24168362622  /Chit Selvi  /. /BRANCH : MUMBAI FORT - 16 Jun 2024 WITHDRAWAL TRANSFER TRANSFER TO 6307198524/ ONLINE TRANSFER / Salary /BRANCH :  CORE BANKING DATA CENTRE - 19 Jun 2024 BY TRANSFER TRANSFER FROM 977432509 Transfer 71993paverblocks /BRANCH :  CORE BANKING DATA CENTRE -",
+            "credit": 0.0,
+            "debit": 50000.0,
+            "balance": 363329.68
+        },
+        {
+            "date": "19 Jun 2024",
+            "description": "/  /XXXXX //UPI/417190233081/18993 190476 /BRANCH :  ATM SERVICE BRANCH - 20 Jun 2024 /  /XXXXX //UPI/417293221585/15822 554316 /BRANCH :  ATM SERVICE BRANCH - 26 Jun 2024 /  /XXXXX //UPI/417875454568/AMZM IDAWafeYiLaFVltx /BRANCH :  ATM SERVICE BRANCH - 27 Jun 2024 BY TRANSFER TRANSFER FROM 977432509 Transfer 71993Received from school /BRANCH :  CORE BANKING DATA CENTRE -",
+            "credit": 0.0,
+            "debit": 44570.0,
+            "balance": 407202.68
+        },
+        {
+            "date": "28 Jun 2024",
+            "description": "WITHDRAWAL TRANSFER TRANSFER TO 7739436345  Transfer 77394Groceries/BRANCH : CORE BANKING DATA CENTRE - 28 Jun 2024 BY TRANSFER TRANSFER FROM 7739436345MOBILE TRANSFER  /BRANCH : CORE BANKING DATA CENTRE -",
+            "credit": 0.0,
+            "debit": 100000.0,
+            "balance": 492202.68
+        },
+        {
+            "date": "29 Jun 2024",
+            "description": "WITHDRAWAL TRANSFER TRANSFER TO 7620156656  PAPL- EMI/BRANCH : TAMBARAM EAST - 30 Jun 2024 CREDIT INTEREST -",
+            "credit": 0.0,
+            "debit": 4993.0,
+            "balance": 485233.68
+        },
+        {
+            "date": "01 Jul 2024",
+            "description": "KVBL0001192/KARTHIKEY AN M /XXXXX /karthickmanogaran871@yb l/UPI/418343857383/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 01 Jul 2024 KVBL0001192/KARTHIKEY AN M /XXXXX /karthickmanogaran871@yb l/UPI/418333798957/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 01 Jul 2024 KVBL0001192/KARTHIKEY AN M /XXXXX /karthickmanogaran871@yb l/UPI/418383439025/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 05 Jul 2024 TRANSFER TO 97158001061 034910211018/SBIN/Perso nal//IMPS/P2A/4187127499 26//BRANCH :  ATM SERVICE BRANCH - 05 Jul 2024 TRANSFER TO 88907001068 /IMPS COMMISSION CHARGES/418712749926// BRANCH :  ATM SERVICE BRANCH - 05 Jul 2024 BY TRANSFER TRANSFER FROM 7739436345MOBILE TRANSFER  /BRANCH : CORE BANKING DATA CENTRE -",
+            "credit": 0.0,
+            "debit": 50000.0,
+            "balance": 505130.73
+        },
+        {
+            "date": "06 Jul 2024",
+            "description": "CASH DEP/TAMBARAM EAST /Deposit by SELF -",
+            "credit": 0.0,
+            "debit": 500000.0,
+            "balance": 1005130.73
+        },
+        {
+            "date": "07 Jul 2024",
+            "description": "KVBL0001192/KARTHIKEY AN M /XXXXX73572/karthickmano garan87@okhdfcbank/UPI/4 18961637898/payment return /BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 25000.0,
+            "balance": 1030130.73
+        },
+        {
+            "date": "07 Jul 2024",
+            "description": "KVBL0001192/KARTHIKEY AN M /XXXXX73572/karthickmano garan87@okhdfcbank/UPI/4 18964352883/payment /BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 25000.0,
+            "balance": 1055130.73
+        },
+        {
+            "date": "19 Jul 2024",
+            "description": "/  /XXXXX //UPI/420195010937/18993 190476 /BRANCH :  ATM SERVICE BRANCH - 20 Jul 2024 CASH DEP/TAMBARAM EAST /Deposit by SELF /BRANCH :  TAMBARAM EAST -",
+            "credit": 0.0,
+            "debit": 650000.0,
+            "balance": 1643631.73
+        },
+        {
+            "date": "20 Jul 2024",
+            "description": "/  /XXXXX //UPI/420298372817/15822 554316 /BRANCH :  ATM SERVICE BRANCH - 21 Jul 2024 RATN000RAPL/Amazon India  /XXXXX /amazon@rapl /UPI/420341201846/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 21 Jul 2024 YESB0APLUPI/Amazon India  /XXXXX /amazon@yapl /UPI/420391339659/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 22 Jul 2024 WITHDRAWAL TRANSFER TRANSFER TO 7739436345  Transfer 77394Hyundai service/BRANCH :  CORE BANKING DATA CENTRE - 23 Jul 2024 YESB0YBLUPI/PhonePe /XXXXX  /BBPSBP@ybl /UPI/457148275951/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 25 Jul 2024 TRANSFER FROM 97157001062/IMPS/P2A/42 0704684081/ /RDA remittan/REMIT/BRANCH : ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 20000.0,
+            "balance": 1602575.53
+        },
+        {
+            "date": "26 Jul 2024",
+            "description": "HDFC0000499/ZEPTO/XXX XX  /zepto.payu@hdfcbank /UPI/457470201159/UPI/BR ANCH :  ATM SERVICE BRANCH - 26 Jul 2024 HDFC0000240/ZEPTO/XXX XX56987/zepto.payu@hdfc bank /UPI/420817003610/RRRICI 7f22cfd4814346 /BRANCH : ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 19.0,
+            "balance": 1602134.4
+        },
+        {
+            "date": "27 Jul 2024",
+            "description": "TRANSFER FROM 97161000121 NEFT/DBSS/0811OP41389 91084  /SELVI R  / /BRANCH :  MUMBAI FORT -",
+            "credit": 0.0,
+            "debit": 110800.0,
+            "balance": 1696535.4
+        },
+        {
+            "date": "29 Jul 2024",
+            "description": "YESB0APLUPI/Amazon India  /XXXXX /amazon@yapl /UPI/457789747582/You are paying for a /BRANCH : ATM SERVICE BRANCH - 29 Jul 2024 WITHDRAWAL TRANSFER TRANSFER TO 7620156656  PAPL- EMI/BRANCH : TAMBARAM EAST - 29 Jul 2024 CNRB0000033/jrameshpkt @okicici  /XXXXX /jrameshpkt@okicici/UPI/42 1107260526/UPI/BRANCH : ATM SERVICE BRANCH - 29 Jul 2024 HDFC0000001/G R THANGAMALIGAI JEWELLERS  /XXXXX /grthangamaligaijewel.6308 4342@hdfcbank /UPI/457756364883/UPI/BR ANCH :  ATM SERVICE BRANCH - 29 Jul 2024 TRANSFER TO 97158001061 01192155000114463/KVBL/ NA //IMPS/P2A/421116539029/ /BRANCH :  ATM SERVICE BRANCH - 29 Jul 2024 TRANSFER TO 88907001068 /IMPS COMMISSION CHARGES/421116539029// BRANCH :  ATM SERVICE BRANCH - 29 Jul 2024 TRANSFER FROM 97157001062 /IMPS/P2A/421116988755/ /return/KARTHIKEYAN /BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 50000.0,
+            "balance": 1492752.45
+        },
+        {
+            "date": "29 Jul 2024",
+            "description": "YESB0APLUPI/Amazon India  /XXXXX /amazon@yapl /UPI/457789747582/You are paying for a /BRANCH : ATM SERVICE BRANCH - 29 Jul 2024 WITHDRAWAL TRANSFER TRANSFER TO 7620156656  PAPL- EMI/BRANCH : TAMBARAM EAST - 29 Jul 2024 CNRB0000033/jrameshpkt @okicici  /XXXXX /jrameshpkt@okicici/UPI/42 1107260526/UPI/BRANCH : ATM SERVICE BRANCH - 29 Jul 2024 HDFC0000001/G R THANGAMALIGAI JEWELLERS  /XXXXX /grthangamaligaijewel.6308 4342@hdfcbank /UPI/457756364883/UPI/BR ANCH :  ATM SERVICE BRANCH - 29 Jul 2024 TRANSFER TO 97158001061 01192155000114463/KVBL/ NA //IMPS/P2A/421116539029/ /BRANCH :  ATM SERVICE BRANCH - 29 Jul 2024 TRANSFER TO 88907001068 /IMPS COMMISSION CHARGES/421116539029// BRANCH :  ATM SERVICE BRANCH - 29 Jul 2024 TRANSFER FROM 97157001062 /IMPS/P2A/421116988755/ /return/KARTHIKEYAN /BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 10000.0,
+            "balance": 1382752.45
+        },
+        {
+            "date": "29 Jul 2024",
+            "description": "YESB0APLUPI/Amazon India  /XXXXX /amazon@yapl /UPI/457789747582/You are paying for a /BRANCH : ATM SERVICE BRANCH - 29 Jul 2024 WITHDRAWAL TRANSFER TRANSFER TO 7620156656  PAPL- EMI/BRANCH : TAMBARAM EAST - 29 Jul 2024 CNRB0000033/jrameshpkt @okicici  /XXXXX /jrameshpkt@okicici/UPI/42 1107260526/UPI/BRANCH : ATM SERVICE BRANCH - 29 Jul 2024 HDFC0000001/G R THANGAMALIGAI JEWELLERS  /XXXXX /grthangamaligaijewel.6308 4342@hdfcbank /UPI/457756364883/UPI/BR ANCH :  ATM SERVICE BRANCH - 29 Jul 2024 TRANSFER TO 97158001061 01192155000114463/KVBL/ NA //IMPS/P2A/421116539029/ /BRANCH :  ATM SERVICE BRANCH - 29 Jul 2024 TRANSFER TO 88907001068 /IMPS COMMISSION CHARGES/421116539029// BRANCH :  ATM SERVICE BRANCH - 29 Jul 2024 TRANSFER FROM 97157001062 /IMPS/P2A/421116988755/ /return/KARTHIKEYAN /BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 1098.22,
+            "balance": 1381654.23
+        },
+        {
+            "date": "30 Jul 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 41000.0,
+            "balance": 1340654.23
+        },
+        {
+            "date": "30 Jul 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 85.0,
+            "balance": 1340569.23
+        },
+        {
+            "date": "30 Jul 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2114.0,
+            "balance": 1338455.23
+        },
+        {
+            "date": "31 Jul 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1324.0,
+            "balance": 1337131.23
+        },
+        {
+            "date": "31 Jul 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 15000.0,
+            "balance": 1322131.23
+        },
+        {
+            "date": "31 Jul 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2200.0,
+            "balance": 1319931.23
+        },
+        {
+            "date": "31 Jul 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 9000.0,
+            "balance": 1310931.23
+        },
+        {
+            "date": "31 Jul 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 395.0,
+            "balance": 1310536.23
+        },
+        {
+            "date": "31 Jul 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1000.0,
+            "balance": 1309536.23
+        },
+        {
+            "date": "31 Jul 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1000.0,
+            "balance": 1308536.23
+        },
+        {
+            "date": "01 Aug 2024",
+            "description": "CNRB0000033/rkumar.hom eloan@okicici/XXXXX /rkumar.homeloan@okicici /UPI/458044093044/IT papers and vehicl /BRANCH :  ATM SERVICE BRANCH - 01 Aug 2024 CNRB0000033/jrameshpkt @okicici  /XXXXX /jrameshpkt@okicici/UPI/45 8063495406/cuddappa slab /BRANCH :  ATM SERVICE BRANCH - 01 Aug 2024 KVBL0001192/KARTHIKEY AN M /XXXXX /karthickmanogaran87@oks bi  /UPI/458060110866/tyre /BRANCH :  ATM SERVICE BRANCH - 01 Aug 2024 YESB0YBLUPI/PhonePe /XXXXX  /BBPSBP@ybl /UPI/458034279695/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 01 Aug 2024 WITHDRAWAL TRANSFER TRANSFER TO 7739436345  MOBILE TRANSFER/Hyundai service /BRANCH :  CORE BANKING DATA CENTRE - 01 Aug 2024 HDFC0000001/V3 AUTOMOTIVES PVT LTD /XXXXX /v3automotivespvtltd.76079 381@hdfcbank /UPI/421439446719/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 01 Aug 2024 KVBL0001192/KARTHIKEY AN M /XXXXX73572/karthickmano garan87@oksbi /UPI/421410157809/pay -",
+            "credit": 0.0,
+            "debit": 45000.0,
+            "balance": 1179622.23
+        },
+        {
+            "date": "01 Aug 2024",
+            "description": "SBIN0061766/J SUBASH SANKAR /XXXXX /subashshivani0@okaxis/U PI/421413044815/car parking rental/BRANCH : ATM SERVICE BRANCH - 02 Aug 2024 UTIB0000100/Amazon Pay Groceries/XXXXX /amazonpaygrocery@apl /UPI/421548505877/You are paying for a /BRANCH : ATM SERVICE BRANCH - 02 Aug 2024 HDFC0000240/DIGITAL AGE RETAIL PRIVATE LIM /XXXXX /digitalageretailprivatecashfr ee@hdfcban/UPI/42154630 4488/FirstCry Shopping /BRANCH :  ATM SERVICE BRANCH - 02 Aug 2024 TRANSFER FROM 95648011646NPCI CR.IOCL LPG SUBSIDY P08240026D54F  /BRANCH :  SERVICE BRANCH (CHENNAI) -",
+            "credit": 0.0,
+            "debit": 24.95,
+            "balance": 1161808.55
+        },
+        {
+            "date": "03 Aug 2024",
+            "description": "BRANCH :  TAMBARAM EAST/ SHOPPERS STOP LTDCHENNAI  POS TXN SEQ NO 421619968539 POS ID 27130330 / - 03 Aug 2024 ICIC0DC0099/SHOPPERS STOP LTD/XXXXX /ss331.palladiumchennai@i cici /UPI/421652636107/UPI/BR ANCH :  ATM SERVICE BRANCH - 03 Aug 2024 YESB0YBLUPI/ADYAR ANANDA BHAVAN SWEETS IND  /XXXXX /a2btamilnadu@ybl /UPI/421641049854/Payme nt for 50007678 /BRANCH : ATM SERVICE BRANCH - 04 Aug 2024 IDIB000S080/Mrs S UMA /XXXXX  /9952188690@axl /UPI/458320621640/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 05 Aug 2024 YESB0APLUPI/Amazon India /XXXXX94230/amazon.refu nds@yapl /UPI/421702701663/Refund for your Amaz /BRANCH : ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 928.0,
+            "balance": 1106703.45
+        },
+        {
+            "date": "05 Aug 2024",
+            "description": "ICIC0DC0099/INTIMI INDIA PRIVATE/XXXXX /bharatpe.9100499733@icic i  /UPI/421898819772/Pay To PALLADIUM MAL /BRANCH :  ATM SERVICE BRANCH - 05 Aug 2024 YESB0YESUPI/KAILASH PARBAT CUISI/XXXXX /bharatpe907720034842@y esbankltd /UPI/421826932967/Pay To KAILASH PARBA /BRANCH :  ATM SERVICE BRANCH - 05 Aug 2024 SBIN0001870/Sakibur Sk/XXXXX /8597615808@ybl /UPI/458405684313/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 05 Aug 2024 RATN000RAPL/Amazon India  /XXXXX /amazon@rapl /UPI/421838543708/You are paying for a /BRANCH : ATM SERVICE BRANCH - 06 Aug 2024 ICIC0DC0099/Geddit Convenience Private lim /XXXXX /gedditzepto.bdpg@icici /UPI/458532960490/UPI/BR ANCH :  ATM SERVICE BRANCH - 06 Aug 2024 ICIC0DC0099/Geddit Convenience Private lim /XXXXX /gedditzepto.bdpg@icici /UPI/421989249872/UPI/BR ANCH :  ATM SERVICE BRANCH - 06 Aug 2024 IDIB000S080/Mrs S UMA /XXXXX88690/9952188690 @ibl -",
+            "credit": 0.0,
+            "debit": 1000.0,
+            "balance": 1045359.88
+        },
+        {
+            "date": "06 Aug 2024",
+            "description": "IDIB000S080/Mrs S UMA /XXXXX88690/9952188690 @ibl /UPI/458530916640/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 9000.0,
+            "balance": 1054359.88
+        },
+        {
+            "date": "07 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 615.0,
+            "balance": 1024306.68
+        },
+        {
+            "date": "07 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 6536.0,
+            "balance": 1017770.68
+        },
+        {
+            "date": "08 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 779.0,
+            "balance": 1016991.68
+        },
+        {
+            "date": "08 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 587.0,
+            "balance": 1016404.68
+        },
+        {
+            "date": "08 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 6801.0,
+            "balance": 1009603.68
+        },
+        {
+            "date": "09 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 5.0,
+            "balance": 1009598.68
+        },
+        {
+            "date": "09 Aug 2024",
+            "description": "HDFC0000240/APPLE MEDIA SERVICES/XXXXX56987/a ppleservices.bdsi@hdfcban k/UPI/422270410935/Mand ate Refund Test  /BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 5.0,
+            "balance": 1009603.68
+        },
+        {
+            "date": "09 Aug 2024",
+            "description": "HDFC0000240/APPLE MEDIA SERVICES/XXXXX56987/a ppleservices.bdsi@hdfcban k/UPI/422270410935/Mand ate Refund Test  /BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 2000.0,
+            "balance": 908253.47
+        },
+        {
+            "date": "09 Aug 2024",
+            "description": "HDFC0000240/APPLE MEDIA SERVICES/XXXXX56987/a ppleservices.bdsi@hdfcban k/UPI/422270410935/Mand ate Refund Test  /BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 2000.0,
+            "balance": 906253.47
+        },
+        {
+            "date": "10 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 30000.0,
+            "balance": 876253.47
+        },
+        {
+            "date": "10 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 7781.5,
+            "balance": 868471.97
+        },
+        {
+            "date": "10 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1498.0,
+            "balance": 866973.97
+        },
+        {
+            "date": "10 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 28.0,
+            "balance": 866945.97
+        },
+        {
+            "date": "11 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 467.0,
+            "balance": 864478.97
+        },
+        {
+            "date": "11 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 10533.0,
+            "balance": 853945.97
+        },
+        {
+            "date": "11 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 640.0,
+            "balance": 853305.97
+        },
+        {
+            "date": "11 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 100000.0,
+            "balance": 753305.97
+        },
+        {
+            "date": "11 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2364.0,
+            "balance": 750941.97
+        },
+        {
+            "date": "12 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 15000.0,
+            "balance": 735941.97
+        },
+        {
+            "date": "12 Aug 2024",
+            "description": "SBIN0001870/Sakibur Sk/XXXXX /8597615808@ybl /UPI/459140995414/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 12 Aug 2024 HDFC0000080/RAMACHA NDRAN R/XXXXX /ramachandran.c602@okhdf cbank /UPI/459117818464/movie /BRANCH :  ATM SERVICE BRANCH - 12 Aug 2024 HDFC0000080/RAMACHA NDRAN R/XXXXX /ramachandran.c602@okhdf cbank /UPI/459130429259/UPI/BR ANCH :  ATM SERVICE BRANCH - 13 Aug 2024 ICIC0DC0099/Geddit Convenience Private lim /XXXXX /gedditzepto.bdpg@icici /UPI/459280634020/UPI/BR ANCH :  ATM SERVICE BRANCH - 13 Aug 2024 KVBL0001192/KARTHIKEY AN M /XXXXX73572/karthickmano garan87@okhdfcbank/UPI/4 22613010638/Praveen payment/BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 15000.0,
+            "balance": 724445.84
+        },
+        {
+            "date": "13 Aug 2024",
+            "description": "HDFC0000001/ADYAR ANANDA BHAVAN SWEETS IND  /XXXXX /adyaranandabhavanswe.63 253808@hdfcbank /UPI/422614764951/UPI/BR ANCH :  ATM SERVICE BRANCH - 13 Aug 2024 UTIB0000100/Amazon Pay /XXXXX  /amazonupi@apl /UPI/422655317369/You are paying for a /BRANCH : ATM SERVICE BRANCH - 14 Aug 2024 TRANSFER FROM 97157001062 /IMPS/P2A/422717895843/ /kavin paymen/KARTHIKEY/BRAN CH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 100000.0,
+            "balance": 809955.21
+        },
+        {
+            "date": "15 Aug 2024",
+            "description": "KKBK0008487/ANBUSELV ANK/XXXXX16828/krishnan anbuselvan- 2@okaxis/UPI/4228139320 49/UPI/BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 10000.0,
+            "balance": 709620.29
+        },
+        {
+            "date": "16 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2000.0,
+            "balance": 700419.29
+        },
+        {
+            "date": "16 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 10000.0,
+            "balance": 690419.29
+        },
+        {
+            "date": "16 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1500.0,
+            "balance": 688919.29
+        },
+        {
+            "date": "16 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1771.0,
+            "balance": 687148.29
+        },
+        {
+            "date": "17 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1204.0,
+            "balance": 685944.29
+        },
+        {
+            "date": "17 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2508.0,
+            "balance": 683436.29
+        },
+        {
+            "date": "18 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1522.0,
+            "balance": 676914.29
+        },
+        {
+            "date": "18 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 5000.0,
+            "balance": 671914.29
+        },
+        {
+            "date": "19 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 24400.0,
+            "balance": 647514.29
+        },
+        {
+            "date": "19 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 518.0,
+            "balance": 646996.29
+        },
+        {
+            "date": "19 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 750.0,
+            "balance": 646246.29
+        },
+        {
+            "date": "19 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 31900.0,
+            "balance": 614346.29
+        },
+        {
+            "date": "20 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 587.78,
+            "balance": 613559.51
+        },
+        {
+            "date": "20 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 368.14,
+            "balance": 613191.37
+        },
+        {
+            "date": "20 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 100.0,
+            "balance": 613091.37
+        },
+        {
+            "date": "20 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 315.0,
+            "balance": 612776.37
+        },
+        {
+            "date": "21 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 199.0,
+            "balance": 612577.37
+        },
+        {
+            "date": "21 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 40000.0,
+            "balance": 572577.37
+        },
+        {
+            "date": "21 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 130000.0,
+            "balance": 442577.37
+        },
+        {
+            "date": "21 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 11.8,
+            "balance": 442565.57
+        },
+        {
+            "date": "21 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1994.0,
+            "balance": 440571.57
+        },
+        {
+            "date": "21 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 401.0,
+            "balance": 440170.57
+        },
+        {
+            "date": "21 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 441.0,
+            "balance": 439729.57
+        },
+        {
+            "date": "22 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 276.0,
+            "balance": 439453.57
+        },
+        {
+            "date": "22 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 4747.04,
+            "balance": 434706.53
+        },
+        {
+            "date": "22 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1000.0,
+            "balance": 433706.53
+        },
+        {
+            "date": "23 Aug 2024",
+            "description": "YESB0YBLUPI/PhonePe /XXXXX  /BBPSBP@ybl /UPI/460269189112/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 23 Aug 2024 IOBA0000075/RAMACHAN DRAN  R /XXXXX48916/ramvaishali6 @oksbi/UPI/423675688461/ for Gomathi /BRANCH : ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 300.0,
+            "balance": 433506.53
+        },
+        {
+            "date": "24 Aug 2024",
+            "description": "ICIC0DC0099/zeptonow/XX XXX  /cfzeptonow@icici /UPI/423795781959/UPI/BR ANCH :  ATM SERVICE BRANCH - 25 Aug 2024 UTIB0000100/Amazon Pay /XXXXX  /amazonupi@apl /UPI/423880314593/You are paying for a /BRANCH : ATM SERVICE BRANCH - 25 Aug 2024 BRANCH :  TAMBARAM EAST/ G R THANGAMALIGAI JEWE CHENNAI  POS TXN SEQ NO 423820680768 POS ID 63905207 / - 25 Aug 2024 BRANCH :  TAMBARAM EAST/ G R THANGAMALIGAI JEWE CHENNAI  POS TXN SEQ NO 423820690381 POS ID 63905207 / - 25 Aug 2024 IDIB000T514/Mr Radhakrishnan /XXXXX /rhythmbuilders2017- 1@okaxis/UPI/4238788695 19/Mahalakshmi nagar /BRANCH :  ATM SERVICE BRANCH - 25 Aug 2024 IDIB000T514/Mr Radhakrishnan /XXXXX26206/rhythmbuilde rs2017- 1@okaxis/UPI/4238757114 59/UPI/BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 9000.0,
+            "balance": 275615.87
+        },
+        {
+            "date": "26 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 25000.0,
+            "balance": 250239.31
+        },
+        {
+            "date": "26 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 299.0,
+            "balance": 249940.31
+        },
+        {
+            "date": "26 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 27200.0,
+            "balance": 222740.31
+        },
+        {
+            "date": "27 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 200.0,
+            "balance": 222540.31
+        },
+        {
+            "date": "27 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1000.0,
+            "balance": 221540.31
+        },
+        {
+            "date": "27 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 50000.0,
+            "balance": 171540.31
+        },
+        {
+            "date": "27 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 30.0,
+            "balance": 171510.31
+        },
+        {
+            "date": "27 Aug 2024",
+            "description": "HDFC0000001/ADYAR ANANDA BHAVAN SWEETS IND  /XXXXX /adyaranandabhavanswe.63 272043@hdfcbank /UPI/460629446593/UPI/BR ANCH :  ATM SERVICE BRANCH - 27 Aug 2024 BY TRANSFER TRANSFER FROM 50373527439  UPI-CRADJ- 460238451472 23-08-24 /BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 120.0,
+            "balance": 171262.81
+        },
+        {
+            "date": "27 Aug 2024",
+            "description": "WITHDRAWAL TRANSFER TRANSFER TO 702098306MOBILE TRF/CREDIT CARD/4185080200483494/ Credit Car/BRANCH : CORE BANKING DATA CENTRE - 27 Aug 2024 WITHDRAWAL TRANSFER TRANSFER TO 6960642136  RAZORPAY SOFTWARE PRIVATE- OpthEPVKg2xZhO/Razorpa y//BRANCH :  CORE BANKING DATA CENTRE - 29 Aug 2024 WITHDRAWAL TRANSFER TRANSFER TO 7620156656  PAPL- EMI/BRANCH : TAMBARAM EAST - 29 Aug 2024 CASH DEP/TAMBARAM EAST /Deposit by SELF /BRANCH :  TAMBARAM EAST -",
+            "credit": 0.0,
+            "debit": 500000.0,
+            "balance": 548409.99
+        },
+        {
+            "date": "29 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 500.0,
+            "balance": 545909.99
+        },
+        {
+            "date": "29 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2886.0,
+            "balance": 543023.99
+        },
+        {
+            "date": "29 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 20000.0,
+            "balance": 523023.99
+        },
+        {
+            "date": "29 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 500.0,
+            "balance": 522523.99
+        },
+        {
+            "date": "29 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 3834.72,
+            "balance": 518689.27
+        },
+        {
+            "date": "30 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1399.0,
+            "balance": 517290.27
+        },
+        {
+            "date": "30 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 25000.0,
+            "balance": 492290.27
+        },
+        {
+            "date": "30 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 4500.0,
+            "balance": 487790.27
+        },
+        {
+            "date": "30 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 9960.0,
+            "balance": 477830.27
+        },
+        {
+            "date": "30 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 218.0,
+            "balance": 477612.27
+        },
+        {
+            "date": "31 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 7000.0,
+            "balance": 470612.27
+        },
+        {
+            "date": "31 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 50000.0,
+            "balance": 420612.27
+        },
+        {
+            "date": "31 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 20000.0,
+            "balance": 400612.27
+        },
+        {
+            "date": "31 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 5000.0,
+            "balance": 395606.37
+        },
+        {
+            "date": "31 Aug 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 30000.0,
+            "balance": 365606.37
+        },
+        {
+            "date": "01 Sep 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 100000.0,
+            "balance": 265606.37
+        },
+        {
+            "date": "01 Sep 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2000.0,
+            "balance": 263606.37
+        },
+        {
+            "date": "01 Sep 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 100000.0,
+            "balance": 163606.37
+        },
+        {
+            "date": "01 Sep 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 20000.0,
+            "balance": 143606.37
+        },
+        {
+            "date": "01 Sep 2024",
+            "description": "TRANSFER TO 88907001068 /IMPS COMMISSION CHARGES/424507249331// BRANCH :  ATM SERVICE BRANCH - 01 Sep 2024 IDIB000S080/Mrs S UMA /XXXXX  /9952188690@axl /UPI/461100177545/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 01 Sep 2024 SBIN0061766/J SUBASH SANKAR /XXXXX /subashshivani0@okaxis/U PI/461190698030/car parking rental/BRANCH : ATM SERVICE BRANCH - 01 Sep 2024 YESB0YBLUPI/APOLLO PHARMACY  /XXXXX /APOLLOPHARMACYOFFL INE@ybl /UPI/461181900396/Payme nt for 18366100 /BRANCH : ATM SERVICE BRANCH - 01 Sep 2024 YESB0PTMUPI/14792 Apollo Pharmacy  /XXXXX /paytm-83544864@ptys /UPI/424588220128/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 01 Sep 2024 YESB0YBLUPI/PhonePe /XXXXX  /BBPSBP@ybl /UPI/461193126515/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 01 Sep 2024 YESB0000022/PhonePe /XXXXX99999/phonepemer chant@yesbank /UPI/424518873507/R02 PhonePe Reversal /BRANCH :  ATM SERVICE -",
+            "credit": 0.0,
+            "debit": 3504.0,
+            "balance": 130859.87
+        },
+        {
+            "date": "01 Sep 2024",
+            "description": "TRANSFER TO 88907001068 /IMPS COMMISSION CHARGES/424507249331// BRANCH :  ATM SERVICE BRANCH - 01 Sep 2024 IDIB000S080/Mrs S UMA /XXXXX  /9952188690@axl /UPI/461100177545/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 01 Sep 2024 SBIN0061766/J SUBASH SANKAR /XXXXX /subashshivani0@okaxis/U PI/461190698030/car parking rental/BRANCH : ATM SERVICE BRANCH - 01 Sep 2024 YESB0YBLUPI/APOLLO PHARMACY  /XXXXX /APOLLOPHARMACYOFFL INE@ybl /UPI/461181900396/Payme nt for 18366100 /BRANCH : ATM SERVICE BRANCH - 01 Sep 2024 YESB0PTMUPI/14792 Apollo Pharmacy  /XXXXX /paytm-83544864@ptys /UPI/424588220128/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 01 Sep 2024 YESB0YBLUPI/PhonePe /XXXXX  /BBPSBP@ybl /UPI/461193126515/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 01 Sep 2024 YESB0000022/PhonePe /XXXXX99999/phonepemer chant@yesbank /UPI/424518873507/R02 PhonePe Reversal /BRANCH :  ATM SERVICE -",
+            "credit": 0.0,
+            "debit": 420.31,
+            "balance": 130439.56
+        },
+        {
+            "date": "02 Sep 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 690.06,
+            "balance": 129749.5
+        },
+        {
+            "date": "02 Sep 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1000.0,
+            "balance": 128749.5
+        },
+        {
+            "date": "02 Sep 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1899.0,
+            "balance": 126850.5
+        },
+        {
+            "date": "02 Sep 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 31800.0,
+            "balance": 95050.5
+        },
+        {
+            "date": "02 Sep 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 11000.0,
+            "balance": 84050.5
+        },
+        {
+            "date": "02 Sep 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 5000.0,
+            "balance": 79050.5
+        },
+        {
+            "date": "03 Sep 2024",
+            "description": "RATN000RAPL/Amazon India  /XXXXX /amazon@rapl /UPI/424705994065/You are paying for a /BRANCH : ATM SERVICE BRANCH - 03 Sep 2024 HDFC0000240/zeptonow/X XXXX /zeptonowcashfree@hdfcba nk /UPI/461353294479/UPI/BR ANCH :  ATM SERVICE BRANCH - 03 Sep 2024 BY TRANSFER TRANSFER FROM 7858370996BRANCH : TAMBARAM EAST -",
+            "credit": 0.0,
+            "debit": 650000.0,
+            "balance": 727388.51
+        },
+        {
+            "date": "04 Sep 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 3800.14,
+            "balance": 441539.21
+        },
+        {
+            "date": "04 Sep 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 200.0,
+            "balance": 441339.21
+        },
+        {
+            "date": "04 Sep 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 12000.0,
+            "balance": 429339.21
+        },
+        {
+            "date": "04 Sep 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 3843.32,
+            "balance": 425495.89
+        },
+        {
+            "date": "05 Sep 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 406.78,
+            "balance": 425089.11
+        },
+        {
+            "date": "05 Sep 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 624.15,
+            "balance": 424464.96
+        },
+        {
+            "date": "05 Sep 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 420.36,
+            "balance": 424044.6
+        },
+        {
+            "date": "05 Sep 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 3060.96,
+            "balance": 420983.64
+        },
+        {
+            "date": "05 Sep 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 39690.0,
+            "balance": 381293.64
+        },
+        {
+            "date": "05 Sep 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 8200.0,
+            "balance": 373093.64
+        },
+        {
+            "date": "05 Sep 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2660.0,
+            "balance": 370433.64
+        },
+        {
+            "date": "06 Sep 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 691.18,
+            "balance": 369742.46
+        },
+        {
+            "date": "06 Sep 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2000.0,
+            "balance": 367742.46
+        },
+        {
+            "date": "06 Sep 2024",
+            "description": "UTIB0000553/Pixel Commerce/XXXXX /8431238493-1@okbizaxis /UPI/461636474444/nighty/ BRANCH :  ATM SERVICE BRANCH - 06 Sep 2024 IOBA0000075/RAMACHAN DRAN  R  /XXXXX /ramvaishali6@oksbi/UPI/42 5052183242/Maintenance S1 /BRANCH :  ATM SERVICE BRANCH - 07 Sep 2024 UTIB0000100/Amazon Pay India Pvt Ltd /XXXXX71812/amazon.refu nds@axisbank /UPI/425164987336/Refund for your Amaz /BRANCH : ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 624.15,
+            "balance": 367385.61
+        },
+        {
+            "date": "07 Sep 2024",
+            "description": "UTIB0000100/Amazon Pay India Pvt Ltd /XXXXX71812/amazon.refu nds@axisbank /UPI/425164997717/Refund for your Amaz /BRANCH : ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 1310.0,
+            "balance": 368695.61
+        },
+        {
+            "date": "07 Sep 2024",
+            "description": "BY TRANSFER TRANSFER FROM 50373527439  UPI-CRADJ- 424999989480 05-09-24 /BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 14.0,
+            "balance": 368709.61
+        },
+        {
+            "date": "08 Sep 2024",
+            "description": "KVBL0001192/KARTHIKEY AN M /XXXXX /karthickmanogaran87@okh dfcbank/UPI/425236265535 /UPI/BRANCH :  ATM SERVICE BRANCH - 08 Sep 2024 UTIB0000100/CODERAYS IT PRIVATE LIMITED /XXXXX /omtamilcalendar199.rzp@a xisbank /UPI/425272011621/Payvia Razorpay /BRANCH :  ATM SERVICE BRANCH - 09 Sep 2024 RATN000RAPL/Amazon India /XXXXX94126/amazon.refu nds@rapl /UPI/425397803069/Refund for your Amaz /BRANCH : ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 546.0,
+            "balance": 365027.61
+        },
+        {
+            "date": "09 Sep 2024",
+            "description": "SBIN0001870/Sakibur Sk/XXXXX /8597615808@ybl /UPI/461912123863/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 09 Sep 2024 UTIB0AXLUPI/PhonePe /XXXXX  /BBPSBP@axl /UPI/461999208076/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 09 Sep 2024 TRANSFER FROM 94957000128 RTGS/FDRL/FDRLR520240 90900675327/BHUVANES/ /BRANCH :  MUMBAI FORT -",
+            "credit": 0.0,
+            "debit": 1100000.0,
+            "balance": 1430427.61
+        },
+        {
+            "date": "09 Sep 2024",
+            "description": "SBIN0001870/Sakibur Sk/XXXXX /8597615808@ybl /UPI/461912123863/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 09 Sep 2024 UTIB0AXLUPI/PhonePe /XXXXX  /BBPSBP@axl /UPI/461999208076/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 09 Sep 2024 TRANSFER FROM 94957000128 RTGS/FDRL/FDRLR520240 90900675327/BHUVANES/ /BRANCH :  MUMBAI FORT -",
+            "credit": 0.0,
+            "debit": 580.8,
+            "balance": 1424336.81
+        },
+        {
+            "date": "09 Sep 2024",
+            "description": "SBIN0001870/Sakibur Sk/XXXXX /8597615808@ybl /UPI/461912123863/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 09 Sep 2024 UTIB0AXLUPI/PhonePe /XXXXX  /BBPSBP@axl /UPI/461999208076/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 09 Sep 2024 TRANSFER FROM 94957000128 RTGS/FDRL/FDRLR520240 90900675327/BHUVANES/ /BRANCH :  MUMBAI FORT -",
+            "credit": 0.0,
+            "debit": 25000.0,
+            "balance": 1399336.81
+        },
+        {
+            "date": "09 Sep 2024",
+            "description": "SBIN0001870/Sakibur Sk/XXXXX /8597615808@ybl /UPI/461912123863/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 09 Sep 2024 UTIB0AXLUPI/PhonePe /XXXXX  /BBPSBP@axl /UPI/461999208076/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 09 Sep 2024 TRANSFER FROM 94957000128 RTGS/FDRL/FDRLR520240 90900675327/BHUVANES/ /BRANCH :  MUMBAI FORT -",
+            "credit": 0.0,
+            "debit": 5.31,
+            "balance": 1399331.5
+        },
+        {
+            "date": "09 Sep 2024",
+            "description": "SBIN0001870/Sakibur Sk/XXXXX /8597615808@ybl /UPI/461912123863/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 09 Sep 2024 UTIB0AXLUPI/PhonePe /XXXXX  /BBPSBP@axl /UPI/461999208076/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 09 Sep 2024 TRANSFER FROM 94957000128 RTGS/FDRL/FDRLR520240 90900675327/BHUVANES/ /BRANCH :  MUMBAI FORT -",
+            "credit": 0.0,
+            "debit": 2000.0,
+            "balance": 1397331.5
+        },
+        {
+            "date": "09 Sep 2024",
+            "description": "SBIN0001870/Sakibur Sk/XXXXX /8597615808@ybl /UPI/461912123863/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 09 Sep 2024 UTIB0AXLUPI/PhonePe /XXXXX  /BBPSBP@axl /UPI/461999208076/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 09 Sep 2024 TRANSFER FROM 94957000128 RTGS/FDRL/FDRLR520240 90900675327/BHUVANES/ /BRANCH :  MUMBAI FORT -",
+            "credit": 0.0,
+            "debit": 10000.0,
+            "balance": 1387331.5
+        },
+        {
+            "date": "10 Sep 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 598.0,
+            "balance": 1386733.5
+        },
+        {
+            "date": "10 Sep 2024",
+            "description": "HDFC0000240/zeptonow/X XXXX /zeptonowcashfree@hdfcba nk /UPI/425457164952/UPI/BR ANCH :  ATM SERVICE BRANCH - 10 Sep 2024 KKBK0008487/ANBUSELV ANK/XXXXX16828/krishnan anbuselvan- 2@okaxis/UPI/4620410203 30/UPI/BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 10000.0,
+            "balance": 1396490.66
+        },
+        {
+            "date": "10 Sep 2024",
+            "description": "BRANCH :  TAMBARAM EAST/ RELIANCE BP MOBILITY L TIRUVAN POS TXN SEQ NO 425414068247 POS ID 99654935 / - 10 Sep 2024 YESB0YBLUPI/Kavitha  M /XXXXX  /q600066434@ybl /UPI/462018309312/UPI/BR ANCH :  ATM SERVICE BRANCH - 11 Sep 2024 WITHDRAWAL TRANSFER TRANSFER TO 6307198524 Mobile/1726028332/Payme nt /BRANCH :  CORE BANKING DATA CENTRE - 11 Sep 2024 TRANSFER TO 89634001060 Txn Charges..00/NEFT/KVBL/ID IBH24255136081 /Karthickkvbl/. /BRANCH : MUMBAI FORT - 11 Sep 2024 TRANSFER FROM 94957000128 RTGS/UCBA/UCBAR52024 091100104429/KARTHIKE/ /BRANCH :  MUMBAI FORT -",
+            "credit": 0.0,
+            "debit": 2000000.0,
+            "balance": 3290890.85
+        },
+        {
+            "date": "12 Sep 2024",
+            "description": "UTIB0AXLUPI/PhonePe /XXXXX  /BBPSBP@axl /UPI/462222965216/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 12 Sep 2024 TRANSFER FROM 97157001062 /IMPS/P2A/425672042173/ /HOME LOAN/KARTHIKEYAN /BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 200000.0,
+            "balance": 3490390.85
+        },
+        {
+            "date": "12 Sep 2024",
+            "description": "CNRB0000033/rkumar.hom eloan@okicici/XXXXX /rkumar.homeloan@okicici /UPI/462229380111/loan /BRANCH :  ATM SERVICE BRANCH - 12 Sep 2024 WITHDRAWAL TRANSFER TRANSFER TO 6307198524 Mobile/1726125277/Loan deductions  /BRANCH : CORE BANKING DATA CENTRE - 12 Sep 2024 BRANCH :  TAMBARAM EAST/ SRI SAKTHI MURUGAN FUE SANGAGI POS TXN SEQ NO 425613297991 POS ID 63260479 / - 12 Sep 2024 RATN000RAPL/Amazon India /XXXXX94126/amazon.refu nds@rapl /UPI/425699420631/Refund for your Amaz /BRANCH : ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 568.0,
+            "balance": 3235338.86
+        },
+        {
+            "date": "13 Sep 2024",
+            "description": "UBIN0560618/RAJESH A/XXXXX /rajeshdesigns03@okaxis /UPI/462328916528/UPI/BR ANCH :  ATM SERVICE BRANCH - 13 Sep 2024 CNRB0000033/jrameshpkt @okicici  /XXXXX /jrameshpkt@okicici/UPI/46 2335054375/UPI/BRANCH : ATM SERVICE BRANCH - 13 Sep 2024 SBIN0005593/SIVASANKA R  S /XXXXX64938/sivasangaers anger@okaxis/UPI/4257530 34773/UPI/BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 10000.0,
+            "balance": 3213038.86
+        },
+        {
+            "date": "13 Sep 2024",
+            "description": "YESB0PTMUPI/Federal Bank Credit Card Bill/XXXXX /ccbillpay@ptybl/UPI/42576 8183274/Payment from PhonePe /BRANCH :  ATM SERVICE BRANCH - 13 Sep 2024 WITHDRAWAL TRANSFER TRANSFER TO 6174603439  PAYTM- 40913705697353043973/pa ytm/  /BRANCH :  CORE BANKING DATA CENTRE - 14 Sep 2024 TRANSFER FROM 97157001062 /IMPS/P2A/425872496321/ /LOAN/KARTHIKEYAN/BR ANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 200000.0,
+            "balance": 3354956.86
+        },
+        {
+            "date": "14 Sep 2024",
+            "description": "BRANCH :  TAMBARAM EAST/ G R THANGAMALIGAI JEWE CHENNAI  POS TXN SEQ NO 425820063470 POS ID 63084342 / - 15 Sep 2024 PUNB0998100/SUTHAKAR SAMBATH /XXXXX /kkasthurim77- 1@okhdfcbank /UPI/462549616767/UPI/BR ANCH :  ATM SERVICE BRANCH - 15 Sep 2024 BKID0008054/RADHAKRIS HNAN M  /XXXXX /rhythmbuilders2017@okaxi s /UPI/462586834330/Mahala kshmi nagar /BRANCH : ATM SERVICE BRANCH - 15 Sep 2024 SBIN0007990/SUBASH SIVALINGAM  /XXXXX /subashsuba732@oksbi /UPI/462575422261/Mahala kshmi nagar /BRANCH : ATM SERVICE BRANCH - 15 Sep 2024 TRANSFER FROM 97157001062 /IMPS/P2A/425972703847/ /HOME LOAN PA/KARTHIKEY/BRANCH : ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 200000.0,
+            "balance": 3453656.86
+        },
+        {
+            "date": "16 Sep 2024",
+            "description": "CNRB0000033/rkumar.hom eloan@okicici/XXXXX /rkumar.homeloan@okicici /UPI/462669290894/loan /BRANCH :  ATM SERVICE BRANCH - 16 Sep 2024 SBIN0005593/SIVASANKA R  S /XXXXX64938/sivasangaers anger@oksbi /UPI/426063713927/UPI/BR ANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 3000.0,
+            "balance": 3439438.26
+        },
+        {
+            "date": "16 Sep 2024",
+            "description": "TRANSFER FROM 97157001062 /IMPS/P2A/426072879404/ /HOME LOAN PA/KARTHIKEY/BRANCH : ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 200000.0,
+            "balance": 3639438.26
+        },
+        {
+            "date": "16 Sep 2024",
+            "description": "YESB0PTMUPI/Jio Prepaid Recharges  /XXXXX /paytm-jiomobility@ptybl /UPI/426050288211/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 16 Sep 2024 IOBA0000075/RAMACHAN DRAN  R /XXXXX48916/ramvaishali6 @oksbi/UPI/426070763359/ UPI/BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 410.0,
+            "balance": 3638849.26
+        },
+        {
+            "date": "16 Sep 2024",
+            "description": "WITHDRAWAL TRANSFER TRANSFER TO 7731977188  TR/BRANCH : TAMBARAM EAST - 16 Sep 2024 WITHDRAWAL TRANSFER TRANSFER TO 7731983443  TR JL CLOSED  /BRANCH : TAMBARAM EAST - 16 Sep 2024 KVBL0001725/KRISHNAM OORTHY T /XXXXX /krishnameenass2016- 2@oksbi /UPI/426086492518/kumar lunch /BRANCH :  ATM SERVICE BRANCH - 16 Sep 2024 SBIN0001870/Sakibur Sk/XXXXX /8597615808@ybl /UPI/462642835562/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 16 Sep 2024 KVBL0001192/KARTHIKEY AN M /XXXXX73572/karthickmano garan87@okaxis /UPI/426076610053/mobile payment /BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 68000.0,
+            "balance": 1596717.26
+        },
+        {
+            "date": "16 Sep 2024",
+            "description": "BRANCH :  TAMBARAM EAST/ CELEBI SERVICES CHENCHENNAI  POS TXN SEQ NO 426022031053 POS ID 00781077 / - 17 Sep 2024 TRANSFER FROM 97161000121 NEFT/DBSS/0811OP41415 39875  /SELVI R  / /BRANCH :  MUMBAI FORT -",
+            "credit": 0.0,
+            "debit": 2500.0,
+            "balance": 1588736.26
+        },
+        {
+            "date": "18 Sep 2024",
+            "description": "TRANSFER TO 89634001060 Txn Amt. Charges..00/NEFT/KVBL/ID IBH24262467650 /Karthickkvbl/. /BRANCH : MUMBAI FORT - 18 Sep 2024 TRANSFER FROM 97157001062 /IMPS/P2A/426221739183/ /pay/KARTHIKEYAN /BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 100000.0,
+            "balance": 1588736.26
+        },
+        {
+            "date": "22 Sep 2024",
+            "description": "UTIB0000100/DIGITAL AGE RETAIL PRIVATE LIM /XXXXX /firstcry.hyperpg@axb /UPI/426616527154/FirstCr y Shopping /BRANCH : ATM SERVICE BRANCH - 23 Sep 2024 TRANSFER TO 89634001060 Txn Charges..00/NEFT/KVBL/ID IBH24267143752 /Karthickkvbl/. /BRANCH : MUMBAI FORT - 23 Sep 2024 TRANSFER TO 89634001060 Txn Amt. Charges..00/NEFT/UTIB/IDI BH24267144130 /Tinkutravels/. /BRANCH : MUMBAI FORT - 23 Sep 2024 KVBL0001192/KARTHIKEY AN M /XXXXX73572/karthickmano garan87@okaxis /UPI/426704130035/return/ BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 20000.0,
+            "balance": 1572072.77
+        },
+        {
+            "date": "23 Sep 2024",
+            "description": "TRANSFER FROM 97157001062 /IMPS/P2A/426720012223/ /Credit card /KARTHIKEY/BRANCH : ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 200000.0,
+            "balance": 1772072.77
+        },
+        {
+            "date": "24 Sep 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 4222.31,
+            "balance": 1548899.74
+        },
+        {
+            "date": "24 Sep 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 50000.0,
+            "balance": 1498899.74
+        },
+        {
+            "date": "24 Sep 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 100.0,
+            "balance": 1498799.74
+        },
+        {
+            "date": "24 Sep 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 25000.0,
+            "balance": 1473799.74
+        },
+        {
+            "date": "26 Sep 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 760.0,
+            "balance": 1473039.74
+        },
+        {
+            "date": "26 Sep 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 299.0,
+            "balance": 1472740.74
+        },
+        {
+            "date": "27 Sep 2024",
+            "description": "WITHDRAWAL TRANSFER TRANSFER TO 6960642136  RAZORPAY SOFTWARE PRIVATE- P27k2twPc24xyW/Razorpay //BRANCH :  CORE BANKING DATA CENTRE - 28 Sep 2024 TRANSFER TO 89634001060 Txn Amt. Charges..00/NEFT/HDFC/I DIBH24272370104  /GRT/. /BRANCH :  MUMBAI FORT - 29 Sep 2024 WITHDRAWAL TRANSFER TRANSFER TO 7620156656  PAPL- EMI/BRANCH : TAMBARAM EAST - 30 Sep 2024 TRANSFER TO 89634001060 Txn Charges..00/NEFT/SBIN/IDI BH24274445752  /S.subash /. /BRANCH :  MUMBAI FORT - 30 Sep 2024 CREDIT INTEREST -",
+            "credit": 0.0,
+            "debit": 7607.0,
+            "balance": 1343118.96
+        },
+        {
+            "date": "01 Oct 2024",
+            "description": "WITHDRAWAL TRANSFER TRANSFER TO 7739436345  Transfer 77394Salary/BRANCH : CORE BANKING DATA CENTRE - 01 Oct 2024 TRANSFER TO 89634001060 Txn Amt. Charges..00/NEFT/KVBL/ID IBH24275255668 /Karthickkvbl/. /BRANCH : MUMBAI FORT - 03 Oct 2024 TRANSFER FROM 97157001062/IMPS/P2A/42 7703770452/ /RDA remittan/REMIT/BRANCH -",
+            "credit": 0.0,
+            "debit": 287450.0,
+            "balance": 1480568.96
+        },
+        {
+            "date": "03 Oct 2024",
+            "description": "TRANSFER FROM 97157001062/IMPS/P2A/42 7703770680/ /RDA remittan/REMIT/BRANCH : ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 287450.0,
+            "balance": 1768018.96
+        },
+        {
+            "date": "03 Oct 2024",
+            "description": "TRANSFER TO 89634001060 Txn Charges..00/NEFT/KVBL/ID IBH24277220085 /Karthickkvbl/. /BRANCH : MUMBAI FORT - 04 Oct 2024 SBIN0015419/S RAJALAKSHMI/XXXXX152 61/soundarrajanbanumathi6 7@okaxis/UPI/4644887855 83/UPI/BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 21000.0,
+            "balance": 1764018.96
+        },
+        {
+            "date": "05 Oct 2024",
+            "description": "KVBL0001192/KARTHIKEY AN M /XXXXX73572/karthickmano garan87@okaxis /UPI/427967158789/icici insurance paym /BRANCH : ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 54754.0,
+            "balance": 1818772.96
+        },
+        {
+            "date": "05 Oct 2024",
+            "description": "TRANSFER TO 89634001060 Txn Charges..00/NEFT/KVBL/ID IBH24279280616 /Karthickkvbl/. /BRANCH : MUMBAI FORT - 08 Oct 2024 TRANSFER TO 89634001060 Txn Charges..00/NEFT/KVBL/ID IBH24282424086 /Karthickkvbl/. /BRANCH : MUMBAI FORT - 08 Oct 2024 TRANSFER TO 89634001060 Txn Amt.",
+            "credit": 0.0,
+            "debit": 100000.0,
+            "balance": 100000.0
+        },
+        {
+            "date": "09 Oct 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 80000.0,
+            "balance": 1559018.96
+        },
+        {
+            "date": "09 Oct 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 50000.0,
+            "balance": 1509018.96
+        },
+        {
+            "date": "09 Oct 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 9000.0,
+            "balance": 1500018.96
+        },
+        {
+            "date": "11 Oct 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 50000.0,
+            "balance": 1450018.96
+        },
+        {
+            "date": "11 Oct 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 81736.6,
+            "balance": 1368282.36
+        },
+        {
+            "date": "12 Oct 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 25000.0,
+            "balance": 1343282.36
+        },
+        {
+            "date": "12 Oct 2024",
+            "description": "/  /XXXXX //UPI/428632484624/MN0B 83210333392/BRANCH : ATM SERVICE BRANCH - 15 Oct 2024 CASH DEP/TAMBARAM EAST /Deposit by SELF /BRANCH :  TAMBARAM EAST -",
+            "credit": 0.0,
+            "debit": 250000.0,
+            "balance": 1593127.36
+        },
+        {
+            "date": "16 Oct 2024",
+            "description": "KVBL0001192/KARTHIKEY AN M /XXXXX /karthickmanogaran87@okh dfcbank/UPI/428923219104 /FedMobile UPI  /BRANCH : ATM SERVICE BRANCH - 17 Oct 2024 KVBL0001192/KARTHIKEY AN M /XXXXX73572/karthickmano garan87@okaxis /UPI/429114620599/UPI/BR ANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 10000.0,
+            "balance": 1603027.36
+        },
+        {
+            "date": "20 Oct 2024",
+            "description": "/  /XXXXX //UPI/429461854867/15822 554316 /BRANCH :  ATM SERVICE BRANCH - 22 Oct 2024 TRANSFER TO 97158001061 01192155000114463/KVBL/ Min//IMPS/P2A/4296105274 42//BRANCH :  ATM SERVICE BRANCH - 22 Oct 2024 TRANSFER TO 88907001068 /IMPS COMMISSION CHARGES/429610527442// BRANCH :  ATM SERVICE BRANCH - 22 Oct 2024 TRANSFER FROM 94957000128 RTGS/DBSS/DBSSR52024 102205387136/SELVI R / /BRANCH :  MUMBAI FORT -",
+            "credit": 0.0,
+            "debit": 332400.0,
+            "balance": 1747011.66
+        },
+        {
+            "date": "23 Oct 2024",
+            "description": "BY TRANSFER TRANSFER FROM 7739436345Mobile/172968 5907/Ayya payment /BRANCH :  CORE BANKING DATA CENTRE -",
+            "credit": 0.0,
+            "debit": 50000.0,
+            "balance": 1797011.66
+        },
+        {
+            "date": "24 Oct 2024",
+            "description": "BY TRANSFER TRANSFER FROM 7739436345Mobile/172974 7894/Ayya balance payment/BRANCH :  CORE BANKING DATA CENTRE -",
+            "credit": 0.0,
+            "debit": 50000.0,
+            "balance": 1832274.96
+        },
+        {
+            "date": "30 Oct 2024",
+            "description": "RATN000RAPL/Amazon India  /XXXXX /amazon@rapl /UPI/966873904395/You are paying for a /BRANCH : ATM SERVICE BRANCH - 30 Oct 2024 YESB0YBLUPI/Geddit Convenience Private Lim /XXXXX /GEDDITCONONLINE@ybl /UPI/228790832111/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 30 Oct 2024 WITHDRAWAL TRANSFER TRANSFER TO 6307198524 Mobile/1730283107/Monthly Expenses /BRANCH : CORE BANKING DATA CENTRE - 30 Oct 2024 TRANSFER TO 97158001061 01192155000114463/KVBL/ Mon//IMPS/P2A/430415371 404//BRANCH :  ATM SERVICE BRANCH - 30 Oct 2024 TRANSFER TO 88907001068 /IMPS COMMISSION CHARGES/430415371404// BRANCH :  ATM SERVICE BRANCH - 30 Oct 2024 WITHDRAWAL TRANSFER TRANSFER TO 6960642136  RAZORPAY SOFTWARE PRIVATE- PFKMWwclA7tmLz/Razorpa y//BRANCH :  CORE BANKING DATA CENTRE - 31 Oct 2024 YESB0PTMUPI/GEDDIT CONVENIENCE PRIVATE LIM  /XXXXX01028/paytm- 83855387@ptybl -",
+            "credit": 0.0,
+            "debit": 1112.33,
+            "balance": 1359321.02
+        },
+        {
+            "date": "31 Oct 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 743.44,
+            "balance": 1358577.58
+        },
+        {
+            "date": "31 Oct 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1112.33,
+            "balance": 1357465.25
+        },
+        {
+            "date": "31 Oct 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1208.0,
+            "balance": 1356257.25
+        },
+        {
+            "date": "01 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 3949.0,
+            "balance": 1352308.25
+        },
+        {
+            "date": "01 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 20377.41,
+            "balance": 1331930.84
+        },
+        {
+            "date": "01 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1148.0,
+            "balance": 1330782.84
+        },
+        {
+            "date": "01 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2.95,
+            "balance": 1320779.89
+        },
+        {
+            "date": "01 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 11475.5,
+            "balance": 1309304.39
+        },
+        {
+            "date": "01 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1.0,
+            "balance": 1309303.39
+        },
+        {
+            "date": "01 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 3000.0,
+            "balance": 1306303.39
+        },
+        {
+            "date": "02 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 398.0,
+            "balance": 1305905.39
+        },
+        {
+            "date": "02 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 100000.0,
+            "balance": 1205905.39
+        },
+        {
+            "date": "02 Nov 2024",
+            "description": "TRANSFER TO 88907001068 /IMPS COMMISSION CHARGES/430710620897// BRANCH :  ATM SERVICE BRANCH - 02 Nov 2024 TRANSFER TO 98906000129 Txn Amt.",
+            "credit": 0.0,
+            "debit": 390000.0,
+            "balance": 28.91
+        },
+        {
+            "date": "04 Nov 2024",
+            "description": "SBIN0001870/Sakibur Sk/XXXXX /8597615808@ibl /UPI/648928518148/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 04 Nov 2024 RATN000RAPL/Amazon India  /XXXXX /amazon@rapl /UPI/964000890027/You are paying for a /BRANCH : ATM SERVICE BRANCH - 04 Nov 2024 KVBL0001192/KARTHIKEY AN M /XXXXX /karthickmanogaran871@ax l/UPI/286603601196/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 04 Nov 2024 HDFC0000080/RAMACHA NDRAN R/XXXXX48916/ramvaishali 6@okhdfcbank /UPI/430954378197/For Gomathi  salary  /BRANCH : ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 3000.0,
+            "balance": 772996.24
+        },
+        {
+            "date": "05 Nov 2024",
+            "description": "TRANSFER FROM 97157001062 /IMPS/P2A/431014825810/ /RDA remittan/REMITLY I/BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 20000.22,
+            "balance": 792996.46
+        },
+        {
+            "date": "06 Nov 2024",
+            "description": "YESB0YBLUPI/Geddit Convenience Private Lim /XXXXX /GEDDITCONONLINE@ybl /UPI/507372968146/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 06 Nov 2024 HDFC0000499/ZEPTO/XXX XX /gedditconvenience.rzp@hd fcbank/UPI/636379852300/ Payment from PhonePe /BRANCH :  ATM SERVICE BRANCH - 06 Nov 2024 KVBL0001192/KARTHIKEY AN M /XXXXX /karthickmanogaran871@ibl /UPI/725482003606/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 06 Nov 2024 SIBL0000625/PRABHAKAR AN V /XXXXX /9884878069@axl /UPI/491993290180/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 06 Nov 2024 BKID0008311/KANAKARAJ A/XXXXX /9962414776@ybl /UPI/256115944609/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 06 Nov 2024 TRANSFER FROM 97157001062 /IMPS/P2A/431114365461/ /pay/KARTHIKEYAN /BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 5000.0,
+            "balance": 782209.63
+        },
+        {
+            "date": "06 Nov 2024",
+            "description": "HDFC0000178/BLUE PRINT /XXXXX /7812006005@axl /UPI/998900186192/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 06 Nov 2024 YESB0PTMUPI/SARASWA THI MOTORS/XXXXX /paytmqr5eu7lh@ptys/UPI/5 71509372436/Payment from PhonePe /BRANCH :  ATM SERVICE BRANCH - 07 Nov 2024 HDFC0000240/zeptonow/X XXXX /zeptonowcashfree@hdfcba nk /UPI/375684437450/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 07 Nov 2024 TRANSFER FROM 94957000128 RTGS/FDRL/FDRLR520241 10700948757/BHUVANES/ /BRANCH :  MUMBAI FORT -",
+            "credit": 0.0,
+            "debit": 200000.0,
+            "balance": 955181.99
+        },
+        {
+            "date": "07 Nov 2024",
+            "description": "TRANSFER FROM 97157001062 /IMPS/P2A/431217431529/ /prabha payme/KARTHIKEY/BRAN CH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 10000.0,
+            "balance": 965181.99
+        },
+        {
+            "date": "08 Nov 2024",
+            "description": "UTIB0000100/Amazon Pay /XXXXX  /amazonupi@apl /UPI/125226446344/You are paying for a /BRANCH : ATM SERVICE BRANCH - 08 Nov 2024 CASH DEP/TAMBARAM EAST /Deposit by SELF /BRANCH :  TAMBARAM EAST -",
+            "credit": 0.0,
+            "debit": 1600000.0,
+            "balance": 2558602.99
+        },
+        {
+            "date": "08 Nov 2024",
+            "description": "UTIB0000100/Amazon Pay /XXXXX  /amazonupi@apl /UPI/125226446344/You are paying for a /BRANCH : ATM SERVICE BRANCH - 08 Nov 2024 CASH DEP/TAMBARAM EAST /Deposit by SELF /BRANCH :  TAMBARAM EAST -",
+            "credit": 0.0,
+            "debit": 660392.0,
+            "balance": 1311501.99
+        },
+        {
+            "date": "08 Nov 2024",
+            "description": "UTIB0000100/Amazon Pay /XXXXX  /amazonupi@apl /UPI/125226446344/You are paying for a /BRANCH : ATM SERVICE BRANCH - 08 Nov 2024 CASH DEP/TAMBARAM EAST /Deposit by SELF /BRANCH :  TAMBARAM EAST -",
+            "credit": 0.0,
+            "debit": 511039.0,
+            "balance": 800462.99
+        },
+        {
+            "date": "09 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1098.0,
+            "balance": 799364.99
+        },
+        {
+            "date": "09 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 79600.0,
+            "balance": 719764.99
+        },
+        {
+            "date": "09 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 8.85,
+            "balance": 719756.14
+        },
+        {
+            "date": "09 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 608.32,
+            "balance": 719147.82
+        },
+        {
+            "date": "09 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 20000.0,
+            "balance": 699147.82
+        },
+        {
+            "date": "09 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 32500.0,
+            "balance": 666647.82
+        },
+        {
+            "date": "09 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 8.85,
+            "balance": 666638.97
+        },
+        {
+            "date": "10 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1659.84,
+            "balance": 664979.13
+        },
+        {
+            "date": "10 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 49500.0,
+            "balance": 615479.13
+        },
+        {
+            "date": "11 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 100000.0,
+            "balance": 515479.13
+        },
+        {
+            "date": "11 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 39200.0,
+            "balance": 476279.13
+        },
+        {
+            "date": "11 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 507.19,
+            "balance": 474422.94
+        },
+        {
+            "date": "11 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 155.0,
+            "balance": 474267.94
+        },
+        {
+            "date": "12 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2502.0,
+            "balance": 471765.94
+        },
+        {
+            "date": "12 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1115.0,
+            "balance": 470650.94
+        },
+        {
+            "date": "12 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 55.0,
+            "balance": 470595.94
+        },
+        {
+            "date": "13 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 6322.21,
+            "balance": 464273.73
+        },
+        {
+            "date": "14 Nov 2024",
+            "description": "CIUB0000708/Mr AKASH SHANMUGAM  /XXXXX /akashbim.1@axl /UPI/037301471586/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 14 Nov 2024 CIUB0000708/Mr AKASH SHANMUGAM  /XXXXX /akashbim.1@axl /UPI/035406580584/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 15 Nov 2024 KVBL0001192/KARTHIKEY AN M /XXXXX /karthickmanogaran871@ax l/UPI/939640034007/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 15 Nov 2024 TRANSFER FROM 97157001062 /IMPS/P2A/432013867251/ /pay/KARTHIKEYAN /BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 50000.0,
+            "balance": 502773.73
+        },
+        {
+            "date": "16 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 100000.0,
+            "balance": 317347.73
+        },
+        {
+            "date": "16 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 40000.0,
+            "balance": 277347.73
+        },
+        {
+            "date": "16 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 8.85,
+            "balance": 277338.88
+        },
+        {
+            "date": "16 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 100000.0,
+            "balance": 177338.88
+        },
+        {
+            "date": "16 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 8.85,
+            "balance": 177330.03
+        },
+        {
+            "date": "16 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 265.0,
+            "balance": 177065.03
+        },
+        {
+            "date": "17 Nov 2024",
+            "description": "KVBL0001192/KARTHIKEY AN M /XXXXX /karthickmanogaran871@ax l/UPI/479772028871/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 18 Nov 2024 RATN000RAPL/Amazon Pay Groceries/XXXXX /amazonpaygrocery@rapl/U PI/335576842602/You are paying for a /BRANCH : ATM SERVICE BRANCH - 18 Nov 2024 HDFC0000080/RAMACHA NDRAN R/XXXXX /7838848916@axl /UPI/190138853226/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 18 Nov 2024 YESB0PTMUPI/Jio Postpaid Bill Payment /XXXXX  /paytm- 53817591@ptybl /UPI/603622938243/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 18 Nov 2024 IOBA0003508/JAIKUMAR K/XXXXX /7305180550@axl /UPI/404936720542/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 18 Nov 2024 TRANSFER FROM 97160000121 NEFT/UCBA/UCBAH24323 931057  /KARTHIKEYAN / /BRANCH :  MUMBAI FORT -",
+            "credit": 0.0,
+            "debit": 200000.0,
+            "balance": 350751.03
+        },
+        {
+            "date": "18 Nov 2024",
+            "description": "ICIC0DC0099/Geddit Convenience Private lim /XXXXX /gedditzepto.bdpg@icici /UPI/323167150146/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 19 Nov 2024 TRANSFER FROM 94957000128 RTGS/UCBA/UCBAR52024 111900295305/KARTHIKE/ /BRANCH :  MUMBAI FORT -",
+            "credit": 0.0,
+            "debit": 200000.0,
+            "balance": 549579.3
+        },
+        {
+            "date": "19 Nov 2024",
+            "description": "CASH DEP/TAMBARAM EAST /Deposit by SELF /BRANCH :  TAMBARAM EAST -",
+            "credit": 0.0,
+            "debit": 1000000.0,
+            "balance": 1549579.3
+        },
+        {
+            "date": "20 Nov 2024",
+            "description": "HDFC0000499/ZEPTO/XXX XX /gedditconvenience.rzp@hd fcbank/UPI/872686062426/ Payment from PhonePe /BRANCH :  ATM SERVICE BRANCH - 20 Nov 2024 /  /XXXXX //UPI/432567797593/18993 190476 /BRANCH :  ATM SERVICE BRANCH - 20 Nov 2024 TRANSFER FROM 97157001062 /IMPS/P2A/432586814750/ /HOME LOAN PA/KARTHIKEY/BRANCH : ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 200000.0,
+            "balance": 1297473.62
+        },
+        {
+            "date": "21 Nov 2024",
+            "description": "TRANSFER TO 97158001061 0110103898015/CNRB/Ce ment //IMPS/P2A/432615278291/ /BRANCH :  ATM SERVICE BRANCH - 21 Nov 2024 TRANSFER TO 88907001068 /IMPS COMMISSION CHARGES/432615278291// BRANCH :  ATM SERVICE BRANCH - 21 Nov 2024 TRANSFER FROM 97157001062 /IMPS/P2A/432687096086/ /HOME LOAN PA/KARTHIKEY/BRANCH : ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 200000.0,
+            "balance": 1383461.46
+        },
+        {
+            "date": "21 Nov 2024",
+            "description": "WITHDRAWAL TRANSFER TRANSFER TO 782304928Mobile/4185080 200483494/  /BRANCH : CORE BANKING DATA CENTRE - 22 Nov 2024 TRANSFER TO 97158001061 0110103898015/CNRB/Tric hy //IMPS/P2A/432707320795/ /BRANCH :  ATM SERVICE BRANCH - 22 Nov 2024 TRANSFER TO 88907001068 /IMPS COMMISSION CHARGES/432707320795// BRANCH :  ATM SERVICE BRANCH - 22 Nov 2024 TRANSFER FROM -",
+            "credit": 0.0,
+            "debit": 200000.0,
+            "balance": 1470236.15
+        },
+        {
+            "date": "22 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 5000.0,
+            "balance": 1465236.15
+        },
+        {
+            "date": "22 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 11000.0,
+            "balance": 1454236.15
+        },
+        {
+            "date": "22 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 5.31,
+            "balance": 1454230.84
+        },
+        {
+            "date": "22 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 14140.0,
+            "balance": 1440090.84
+        },
+        {
+            "date": "22 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 5.31,
+            "balance": 1440085.53
+        },
+        {
+            "date": "22 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 17073.32,
+            "balance": 1423012.21
+        },
+        {
+            "date": "22 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 4603.0,
+            "balance": 1418409.21
+        },
+        {
+            "date": "23 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 50000.0,
+            "balance": 1368409.21
+        },
+        {
+            "date": "23 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 8.85,
+            "balance": 1368400.36
+        },
+        {
+            "date": "23 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1910.0,
+            "balance": 1366490.36
+        },
+        {
+            "date": "23 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 20000.0,
+            "balance": 1346490.36
+        },
+        {
+            "date": "23 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 5.31,
+            "balance": 1346485.05
+        },
+        {
+            "date": "24 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 193.87,
+            "balance": 1346291.18
+        },
+        {
+            "date": "24 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 75000.0,
+            "balance": 1265812.01
+        },
+        {
+            "date": "24 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 8.85,
+            "balance": 1265803.16
+        },
+        {
+            "date": "25 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 34800.0,
+            "balance": 1231003.16
+        },
+        {
+            "date": "25 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1.0,
+            "balance": 1231002.16
+        },
+        {
+            "date": "25 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 36000.0,
+            "balance": 1195002.16
+        },
+        {
+            "date": "25 Nov 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1.0,
+            "balance": 1195001.16
+        },
+        {
+            "date": "25 Nov 2024",
+            "description": "BKID0008054/RADHAKRIS HNAN M  /XXXXX /rhythmbuilders2017@okaxi s /UPI/478500788798/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 27 Nov 2024 TRANSFER FROM 97157001062 /IMPS/P2A/433213624127/ /RDA remittan/REMITLY I/BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 108340.0,
+            "balance": 1286841.16
+        },
+        {
+            "date": "01 Dec 2024",
+            "description": "WITHDRAWAL TRANSFER TRANSFER TO 6307198524 Mobile/1733001162/Monthly Expenses /BRANCH : CORE BANKING DATA CENTRE - 02 Dec 2024 TRANSFER TO 89634001060 Txn Amt. Charges..00/NEFT/ICIC/IDI BH24337475875  /Gurudev Agen/  /BRANCH : MUMBAI FORT - 02 Dec 2024 SBIN0001870/Sakibur Sk/XXXXX /8597615808@ybl /UPI/633224909438/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 02 Dec 2024 TRANSFER TO 89634001060 Txn Amt.",
+            "credit": 0.0,
+            "debit": 100000.0,
+            "balance": 6.0
+        },
+        {
+            "date": "02 Dec 2024",
+            "description": "CASH DEP/TAMBARAM EAST /Deposit by SELF /BRANCH :  TAMBARAM EAST -",
+            "credit": 0.0,
+            "debit": 200000.0,
+            "balance": 711874.71
+        },
+        {
+            "date": "05 Dec 2024",
+            "description": "YESB0APLUPI/Amazon India  /XXXXX /amazon@yapl /UPI/738237143664/You are paying for a /BRANCH : ATM SERVICE BRANCH - 06 Dec 2024 CNRB0000033/RAMESH JEGATHEESAN /XXXXX /9789851451@ibl /UPI/193396169147/Suresh painter /BRANCH :  ATM SERVICE BRANCH - 06 Dec 2024 TRANSFER FROM 94963000121 NEFT/HDFC/N3412434376 72394  /PRABHU PARAM/ /BRANCH :  MUMBAI FORT -",
+            "credit": 0.0,
+            "debit": 545600.0,
+            "balance": 1061643.71
+        },
+        {
+            "date": "06 Dec 2024",
+            "description": "TRANSFER FROM 95642011642NPCI CR.IOCL LPG SUBSIDY P1224010E95E7  /BRANCH :  SERVICE BRANCH (CHENNAI) -",
+            "credit": 0.0,
+            "debit": 24.95,
+            "balance": 1061668.66
+        },
+        {
+            "date": "06 Dec 2024",
+            "description": "HDFC0000080/RAMACHA NDRAN R/XXXXX48916/ramvaishali 6@okhdfcbank /UPI/434122034171/Gomat hi salary /BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 3000.0,
+            "balance": 1064668.66
+        },
+        {
+            "date": "07 Dec 2024",
+            "description": "YESB0YBLUPI/PhonePe /XXXXX  /BBPSBP@ybl /UPI/297545095785/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 08 Dec 2024 SBIN0007990/SUBASH SIVALINGAM  /XXXXX /9500604783@ybl /UPI/245946960611/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 08 Dec 2024 SBIN0007990/SUBASH SIVALINGAM  /XXXXX /9500604783@ybl /UPI/499459899372/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 09 Dec 2024 SBIN0001870/Sakibur Sk/XXXXX /8597615808@ibl /UPI/015511312602/Trichy site payment  /BRANCH : ATM SERVICE BRANCH - 10 Dec 2024 HDFC0000080/RAMACHA NDRAN R/XXXXX /ramvaishali6@okhdfcbank /UPI/124240240740/For S1 lift annual m /BRANCH : ATM SERVICE BRANCH - 10 Dec 2024 TRANSFER TO 89634001060 Txn Charges..00/NEFT/DBSS/ID IBH24345386319  /Chit Selvi  /  /BRANCH : MUMBAI FORT - 11 Dec 2024 TRANSFER FROM 97157001062 /IMPS/P2A/434610810614/ /RDA remittan/REMITLY -",
+            "credit": 0.0,
+            "debit": 271350.0,
+            "balance": 1190420.66
+        },
+        {
+            "date": "11 Dec 2024",
+            "description": "TRANSFER FROM 97157001062 /IMPS/P2A/434611840582/ /RDA remittan/REMITLY I/BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 271350.0,
+            "balance": 1461770.66
+        },
+        {
+            "date": "18 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 5000.0,
+            "balance": 1382419.66
+        },
+        {
+            "date": "19 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 750.0,
+            "balance": 1381669.66
+        },
+        {
+            "date": "20 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 199.0,
+            "balance": 1381470.66
+        },
+        {
+            "date": "21 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 199.0,
+            "balance": 1381271.66
+        },
+        {
+            "date": "21 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 33600.0,
+            "balance": 1347671.66
+        },
+        {
+            "date": "21 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 8.85,
+            "balance": 1347662.81
+        },
+        {
+            "date": "21 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 40000.0,
+            "balance": 1307662.81
+        },
+        {
+            "date": "22 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 19.0,
+            "balance": 1272643.81
+        },
+        {
+            "date": "23 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1241.38,
+            "balance": 1271402.43
+        },
+        {
+            "date": "23 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 500.0,
+            "balance": 1270902.43
+        },
+        {
+            "date": "23 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 329500.0,
+            "balance": 941402.43
+        },
+        {
+            "date": "24 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 10581.76,
+            "balance": 930820.67
+        },
+        {
+            "date": "24 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2000.0,
+            "balance": 928820.67
+        },
+        {
+            "date": "24 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2000.0,
+            "balance": 926820.67
+        },
+        {
+            "date": "24 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1000.0,
+            "balance": 925820.67
+        },
+        {
+            "date": "24 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1000.0,
+            "balance": 924820.67
+        },
+        {
+            "date": "24 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 18400.0,
+            "balance": 906420.67
+        },
+        {
+            "date": "24 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 3000.0,
+            "balance": 903420.67
+        },
+        {
+            "date": "25 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2218.14,
+            "balance": 901202.53
+        },
+        {
+            "date": "25 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 5000.0,
+            "balance": 896153.53
+        },
+        {
+            "date": "26 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 615.03,
+            "balance": 895538.5
+        },
+        {
+            "date": "26 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 500.0,
+            "balance": 895038.5
+        },
+        {
+            "date": "26 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1000.0,
+            "balance": 894038.5
+        },
+        {
+            "date": "26 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 34800.0,
+            "balance": 859238.5
+        },
+        {
+            "date": "26 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 9585.0,
+            "balance": 849653.5
+        },
+        {
+            "date": "27 Dec 2024",
+            "description": "HDFC0000499/ZEPTO/XXX XX  /zepto.payu@hdfcbank /UPI/983849014675/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 27 Dec 2024 CIUB0000708/Mr AKASH SHANMUGAM  /XXXXX /akashbim.1@axl /UPI/069149789371/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 27 Dec 2024 CIUB0000708/Mr AKASH SHANMUGAM  /XXXXX /akashbim.1@axl /UPI/167495984140/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 27 Dec 2024 TRANSFER FROM 97157001062 /IMPS/P2A/436220551059/ /Transfer to /VAISHALI /BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 25000.0,
+            "balance": 872257.89
+        },
+        {
+            "date": "28 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 15000.0,
+            "balance": 849147.89
+        },
+        {
+            "date": "29 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 11962.0,
+            "balance": 837185.89
+        },
+        {
+            "date": "29 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 670.51,
+            "balance": 836515.38
+        },
+        {
+            "date": "29 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 500.0,
+            "balance": 836015.38
+        },
+        {
+            "date": "29 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2000.0,
+            "balance": 834015.38
+        },
+        {
+            "date": "29 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 49100.0,
+            "balance": 784915.38
+        },
+        {
+            "date": "29 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2299.0,
+            "balance": 779696.18
+        },
+        {
+            "date": "29 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2445.0,
+            "balance": 777251.18
+        },
+        {
+            "date": "30 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 5000.0,
+            "balance": 772251.18
+        },
+        {
+            "date": "30 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 500.0,
+            "balance": 771751.18
+        },
+        {
+            "date": "30 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 710.0,
+            "balance": 771041.18
+        },
+        {
+            "date": "30 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 13800.0,
+            "balance": 757241.18
+        },
+        {
+            "date": "30 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 32000.0,
+            "balance": 725241.18
+        },
+        {
+            "date": "30 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1198.0,
+            "balance": 724043.18
+        },
+        {
+            "date": "30 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1100.0,
+            "balance": 722943.18
+        },
+        {
+            "date": "30 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 3572.0,
+            "balance": 719371.18
+        },
+        {
+            "date": "30 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1000.0,
+            "balance": 718371.18
+        },
+        {
+            "date": "30 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 500.0,
+            "balance": 717871.18
+        },
+        {
+            "date": "30 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 340.0,
+            "balance": 717531.18
+        },
+        {
+            "date": "31 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 5093.0,
+            "balance": 712438.18
+        },
+        {
+            "date": "31 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1589.14,
+            "balance": 710849.04
+        },
+        {
+            "date": "31 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 500.0,
+            "balance": 710349.04
+        },
+        {
+            "date": "31 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 679.14,
+            "balance": 709669.9
+        },
+        {
+            "date": "31 Dec 2024",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1000.0,
+            "balance": 708669.9
+        },
+        {
+            "date": "31 Dec 2024",
+            "description": "CIUB0000708/Mr AKASH SHANMUGAM  /XXXXX /akashbim.1@axl /UPI/104255886750/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 31 Dec 2024 YESB0PTMUPI/NUT AND SPICES WEST TAMBARAM /XXXXX /paytmqr28100505010167br 0n9n6bza@paytm /UPI/027860367808/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 31 Dec 2024 TRANSFER FROM 97157001062 /IMPS/P2A/436621634511/ /tra/NAVEENKUMAR /BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 50000.0,
+            "balance": 749369.9
+        },
+        {
+            "date": "31 Dec 2024",
+            "description": "CREDIT INTEREST -",
+            "credit": 0.0,
+            "debit": 8120.0,
+            "balance": 757489.9
+        },
+        {
+            "date": "01 Jan 2025",
+            "description": "BY TRANSFER TRANSFER FROM 50373527439  UPI-CRADJ- 173196779291 30-12-24 /BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 500.0,
+            "balance": 745350.0
+        },
+        {
+            "date": "02 Jan 2025",
+            "description": "IOBA0001678/S ROOBINI /XXXXX  /6382494810@axl /UPI/389269332508/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 02 Jan 2025 CIUB0000296/Mr Munusamy Jaganathan /XXXXX  /9962305438@ibl /UPI/943215821689/Dress Gomathi son /BRANCH : ATM SERVICE BRANCH - 02 Jan 2025 CIUB0000708/Mr AKASH SHANMUGAM  /XXXXX /akashbim.1@axl /UPI/350410715343/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 02 Jan 2025 TRANSFER FROM 95648011646NPCI CR.IOCL LPG SUBSIDY P0125004E372E  /BRANCH :  SERVICE BRANCH (CHENNAI) -",
+            "credit": 0.0,
+            "debit": 24.95,
+            "balance": 584592.06
+        },
+        {
+            "date": "03 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1091.42,
+            "balance": 571664.65
+        },
+        {
+            "date": "03 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 960.0,
+            "balance": 570704.65
+        },
+        {
+            "date": "03 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2000.0,
+            "balance": 568704.65
+        },
+        {
+            "date": "03 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 5000.0,
+            "balance": 563704.65
+        },
+        {
+            "date": "03 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 768.0,
+            "balance": 562936.65
+        },
+        {
+            "date": "04 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 500.0,
+            "balance": 562436.65
+        },
+        {
+            "date": "04 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 25000.0,
+            "balance": 537435.65
+        },
+        {
+            "date": "04 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 3002.4,
+            "balance": 534433.25
+        },
+        {
+            "date": "05 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 784.14,
+            "balance": 533649.11
+        },
+        {
+            "date": "05 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 500.0,
+            "balance": 533149.11
+        },
+        {
+            "date": "05 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1850.0,
+            "balance": 531299.11
+        },
+        {
+            "date": "05 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 24040.0,
+            "balance": 507259.11
+        },
+        {
+            "date": "05 Jan 2025",
+            "description": "TRANSFER TO 88907001068 /IMPS COMMISSION CHARGES/500512456139// BRANCH :  ATM SERVICE BRANCH - 05 Jan 2025 HDFC0000080/RAMACHA NDRAN R/XXXXX48916/ramvaishali 6@okhdfcbank /UPI/500501081000/Gomat hi salary /BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 3000.0,
+            "balance": 510253.8
+        },
+        {
+            "date": "06 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 598.0,
+            "balance": 453307.74
+        },
+        {
+            "date": "06 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 100000.0,
+            "balance": 353307.74
+        },
+        {
+            "date": "06 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 8.85,
+            "balance": 353298.89
+        },
+        {
+            "date": "06 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 500.0,
+            "balance": 352798.89
+        },
+        {
+            "date": "06 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2969.0,
+            "balance": 349829.89
+        },
+        {
+            "date": "06 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 499.0,
+            "balance": 349330.89
+        },
+        {
+            "date": "06 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 739.14,
+            "balance": 348591.75
+        },
+        {
+            "date": "06 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 3599.0,
+            "balance": 344992.75
+        },
+        {
+            "date": "06 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1405.66,
+            "balance": 343587.09
+        },
+        {
+            "date": "06 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 15000.0,
+            "balance": 328587.09
+        },
+        {
+            "date": "07 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1200.0,
+            "balance": 327387.09
+        },
+        {
+            "date": "07 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 7249.0,
+            "balance": 320138.09
+        },
+        {
+            "date": "07 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 5000.0,
+            "balance": 315138.09
+        },
+        {
+            "date": "08 Jan 2025",
+            "description": "TRANSFER FROM 97157001062 /IMPS/P2A/500808133272/ /payment/KARTHIKEYAN/B RANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 120000.0,
+            "balance": 435138.09
+        },
+        {
+            "date": "08 Jan 2025",
+            "description": "TRANSFER FROM 97157001062 /IMPS/P2A/500808133722/ /naveen payme/KARTHIKEY/BRAN CH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 55000.0,
+            "balance": 490138.09
+        },
+        {
+            "date": "08 Jan 2025",
+            "description": "BRANCH :  TAMBARAM EAST/MERCHNT:SCO RECR JOHN  BOSCO RECREATION CHENNAI IN POS TXN SEQ NO 500815182882 TERMINAL- ID 64071037  / - 08 Jan 2025 TRANSFER TO 97158001061 01192155000114463/KVBL/ Hou//IMPS/P2A/500817800 255//BRANCH :  ATM SERVICE BRANCH - 08 Jan 2025 TRANSFER TO 88907001068 /IMPS COMMISSION CHARGES/500817800255// BRANCH :  ATM SERVICE BRANCH - 09 Jan 2025 TRANSFER TO 97158001061 0465301000023627/DBSS/ Chit//IMPS/P2A/500907836 548//BRANCH :  ATM SERVICE BRANCH - 09 Jan 2025 TRANSFER TO 88907001068 /IMPS COMMISSION CHARGES/500907836548// BRANCH :  ATM SERVICE BRANCH - 09 Jan 2025 TRANSFER FROM 97157001062 /IMPS/P2A/500998186651/ /HOME LOAN PA/KARTHIKEY/BRANCH : ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 200000.0,
+            "balance": 578225.93
+        },
+        {
+            "date": "09 Jan 2025",
+            "description": "TRANSFER TO 89634001060 Txn Amt. Charges..00/NEFT/HDFC/I DIBN52025010941811915/ GRT  /  /BRANCH : MUMBAI FORT - 09 Jan 2025 BRANCH :  TAMBARAM EAST/MERCHNT:GAMALI GA G R THANGAMALIGAI JEWE CHENNAI IN POS TXN SEQ NO 500916821487 TERMINAL- ID 63905212  / - 09 Jan 2025 UTIB0AXLUPI/Geddit Convenience Private Lim /XXXXX /GEDDITCONONLINE@axl /UPI/013123571357/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 10 Jan 2025 BRANCH :  TAMBARAM EAST/MERCHNT:00330306 RKR KAFSIMACHENGAL IN POS TXN SEQ NO 501008999293 TERMINAL- ID PR402093  / - 10 Jan 2025 KVBL0001192/KARTHIKEY AN M /XXXXX /karthickmanogaran871@ibl /UPI/440952903591/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 10 Jan 2025 TRANSFER FROM 97157001062 /IMPS/P2A/501098472965/ /HOME LOAN/KARTHIKEYAN /BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 200000.0,
+            "balance": 581328.9
+        },
+        {
+            "date": "10 Jan 2025",
+            "description": "CIUB0000708/Mr AKASH SHANMUGAM  /XXXXX /akashbim.1@axl /UPI/063365244599/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 10 Jan 2025 CNRB0000033/RAMESH JEGATHEESAN /XXXXX /9789851451@ibl /UPI/739426973961/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 10 Jan 2025 BRANCH :  TAMBARAM EAST/MERCHNT:00349601 Bharat Petroleum Corpo Villupu IN POS TXN SEQ NO 501015402247 TERMINAL-ID PR587772  / - 10 Jan 2025 RATN000RAPL/Amazon India  /XXXXX /amazon@rapl /UPI/092329125987/You are paying for a /BRANCH : ATM SERVICE BRANCH - 10 Jan 2025 TRANSFER FROM 97157001062 /IMPS/P2A/501018293946/ /naveen payme/KARTHIKEY/BRAN CH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 200000.0,
+            "balance": 757669.58
+        },
+        {
+            "date": "11 Jan 2025",
+            "description": "RATN000RAPL/Amazon India  /XXXXX /amazon@rapl /UPI/399531964705/You are paying for a /BRANCH : ATM SERVICE BRANCH - 11 Jan 2025 TRANSFER FROM 97157001062/IMPS/P2A/50 1198702448/ /HOME LOAN/KARTHIKE/BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 200000.0,
+            "balance": 955147.27
+        },
+        {
+            "date": "11 Jan 2025",
+            "description": "CNRB0000033/RAMESH JEGATHEESAN /XXXXX /9789851451@ibl /UPI/026039994036/Vimal raj/BRANCH :  ATM SERVICE BRANCH - 11 Jan 2025 WITHDRAWAL TRANSFER TRANSFER TO 6307198524 Mobile/1736585158/Monthly Expenses /BRANCH : CORE BANKING DATA CENTRE - 11 Jan 2025 /  /XXXXX //UPI/501120152876/MN0B 83210333392/BRANCH : ATM SERVICE BRANCH - 12 Jan 2025 TRANSFER FROM 97157001062/IMPS/P2A/50 1298944065/ /IMPS P2A Bhu/KARTH/BRANCH : ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 200000.0,
+            "balance": 1027579.0
+        },
+        {
+            "date": "13 Jan 2025",
+            "description": "BRANCH :  TAMBARAM EAST/MERCHNT:LE INTER LIFE STYLE INTERNATION CHENNAI IN POS TXN SEQ NO 501316512191 TERMINAL- ID 42244930  / - 13 Jan 2025 CIUB0000708/Mr AKASH SHANMUGAM  /XXXXX /akashbim.1@axl /UPI/042512747634/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 13 Jan 2025 BRANCH :  TAMBARAM EAST/MERCHNT:00045312 Reliance Retail Ltd CHENNAI IN POS TXN SEQ NO 501317524484 TERMINAL-ID 20535855  / - 13 Jan 2025 CNRB0000033/RAMESH JEGATHEESAN /XXXXX /9789851451@ibl /UPI/952694763801/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 13 Jan 2025 HDFC0000499/ZEPTO/XXX XX  /zepto.payu@hdfcbank /UPI/880089856187/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 13 Jan 2025 TRANSFER FROM 97157001062 /IMPS/P2A/501399345996/ /HOME/KARTHIKEYAN/BR ANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 100000.0,
+            "balance": 1002468.62
+        },
+        {
+            "date": "14 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1726.0,
+            "balance": 999736.44
+        },
+        {
+            "date": "14 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 3315.0,
+            "balance": 996421.44
+        },
+        {
+            "date": "14 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 37400.0,
+            "balance": 959021.44
+        },
+        {
+            "date": "14 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 4627.0,
+            "balance": 954394.44
+        },
+        {
+            "date": "14 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 3130.0,
+            "balance": 951264.44
+        },
+        {
+            "date": "14 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 150.0,
+            "balance": 951114.44
+        },
+        {
+            "date": "14 Jan 2025",
+            "description": "HDFC0000080/RAMACHA NDRAN R/XXXXX /ramvaishali6@okhdfcbank /UPI/908980099011/S1 EB payment  /BRANCH :  ATM SERVICE BRANCH - 15 Jan 2025 UTIB0AXLUPI/APOLLO PHARMACY  /XXXXX /APOLLOPHARMACYOFFL INE@axl /UPI/162884139778/Payme nt for 18366100 /BRANCH : ATM SERVICE BRANCH - 15 Jan 2025 KVBL0001195/NAGALAKS HMI R /XXXXX19050/9940819050 @ybl /UPI/297698271694/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 50.0,
+            "balance": 950391.72
+        },
+        {
+            "date": "16 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 3179.0,
+            "balance": 943704.72
+        },
+        {
+            "date": "17 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 500.0,
+            "balance": 943204.72
+        },
+        {
+            "date": "17 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 131.99,
+            "balance": 943072.73
+        },
+        {
+            "date": "17 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 75000.0,
+            "balance": 868072.73
+        },
+        {
+            "date": "17 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 8.85,
+            "balance": 868063.88
+        },
+        {
+            "date": "17 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 150000.0,
+            "balance": 718063.88
+        },
+        {
+            "date": "18 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 30000.0,
+            "balance": 686904.88
+        },
+        {
+            "date": "18 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 500.0,
+            "balance": 686404.88
+        },
+        {
+            "date": "18 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 500.0,
+            "balance": 685904.88
+        },
+        {
+            "date": "18 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 486.42,
+            "balance": 685418.46
+        },
+        {
+            "date": "18 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 350.0,
+            "balance": 685068.46
+        },
+        {
+            "date": "18 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 500.0,
+            "balance": 684568.46
+        },
+        {
+            "date": "18 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 3600.0,
+            "balance": 680968.46
+        },
+        {
+            "date": "19 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1560.0,
+            "balance": 679408.46
+        },
+        {
+            "date": "19 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 500.0,
+            "balance": 678908.46
+        },
+        {
+            "date": "19 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 5000.0,
+            "balance": 673908.46
+        },
+        {
+            "date": "20 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 199.0,
+            "balance": 673709.46
+        },
+        {
+            "date": "20 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 5640.0,
+            "balance": 668069.46
+        },
+        {
+            "date": "20 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2.95,
+            "balance": 668066.51
+        },
+        {
+            "date": "20 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 11500.0,
+            "balance": 656566.51
+        },
+        {
+            "date": "20 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 889.21,
+            "balance": 655677.3
+        },
+        {
+            "date": "20 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 221.99,
+            "balance": 655455.31
+        },
+        {
+            "date": "20 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 550.0,
+            "balance": 654905.31
+        },
+        {
+            "date": "20 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 660.0,
+            "balance": 654245.31
+        },
+        {
+            "date": "21 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 199.0,
+            "balance": 654046.31
+        },
+        {
+            "date": "21 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 10000.0,
+            "balance": 631378.31
+        },
+        {
+            "date": "21 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 510.0,
+            "balance": 630868.31
+        },
+        {
+            "date": "21 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 40900.0,
+            "balance": 589968.31
+        },
+        {
+            "date": "21 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 10000.0,
+            "balance": 579968.31
+        },
+        {
+            "date": "22 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 410.91,
+            "balance": 579557.4
+        },
+        {
+            "date": "22 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 96167.0,
+            "balance": 483390.4
+        },
+        {
+            "date": "22 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 5000.0,
+            "balance": 478390.4
+        },
+        {
+            "date": "23 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 322.7,
+            "balance": 478067.7
+        },
+        {
+            "date": "23 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 660.0,
+            "balance": 477407.7
+        },
+        {
+            "date": "23 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 3376.14,
+            "balance": 474031.56
+        },
+        {
+            "date": "23 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 5370.62,
+            "balance": 468660.94
+        },
+        {
+            "date": "23 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 100.0,
+            "balance": 468560.94
+        },
+        {
+            "date": "23 Jan 2025",
+            "description": "TRANSFER FROM 94957000128 RTGS/FDRL/FDRLR520250 12300709395/BHUVANES/ /BRANCH :  MUMBAI FORT -",
+            "credit": 0.0,
+            "debit": 450000.0,
+            "balance": 918560.94
+        },
+        {
+            "date": "24 Jan 2025",
+            "description": "UTIB0000100/Amazon Pay /XXXXX  /amazonupi@apl /UPI/533104814199/You are paying for a /BRANCH : ATM SERVICE BRANCH - 24 Jan 2025 UTIB0000100/Amazon Pay Groceries/XXXXX /amazonpaygrocery@apl /UPI/676103288454/You are paying for a /BRANCH : ATM SERVICE BRANCH - 24 Jan 2025 HDFC0001794/ZEPTONO W/XXXXX /zeptonow.esbz@hdfcbank /UPI/234441549062/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 24 Jan 2025 KVBL0001192/KARTHIKEY AN M /XXXXX /karthickmanogaran87@okh dfcbank/UPI/502483731104 /UPI/BRANCH :  ATM SERVICE BRANCH - 24 Jan 2025 KVBL0001192/KARTHIKEY AN M /XXXXX73572/karthickmano garan87@okhdfcbank/UPI/5 02404309306/UPI/BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 100.0,
+            "balance": 622245.91
+        },
+        {
+            "date": "25 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 500.0,
+            "balance": 591737.06
+        },
+        {
+            "date": "25 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2000.0,
+            "balance": 589737.06
+        },
+        {
+            "date": "25 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 165.2,
+            "balance": 589571.86
+        },
+        {
+            "date": "25 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 5000.0,
+            "balance": 584571.86
+        },
+        {
+            "date": "25 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 5000.0,
+            "balance": 579571.86
+        },
+        {
+            "date": "26 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 910.78,
+            "balance": 578661.08
+        },
+        {
+            "date": "26 Jan 2025",
+            "description": "KVBL0001192/KARTHIKEY AN M /XXXXX /karthickmanogaran871@ibl /UPI/734805626057/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 27 Jan 2025 CNRB0000033/RAMESH JEGATHEESAN /XXXXX /9789851451@ibl /UPI/686331332355/Vimalra j payment  /BRANCH :  ATM SERVICE BRANCH - 27 Jan 2025 SBIN0001870/Sakibur Sk/XXXXX /8597615808@ybl /UPI/069046343287/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 27 Jan 2025 WITHDRAWAL TRANSFER TRANSFER TO 926724080TECHPROCESS -555510357/FEDERAL BANK LIMITED/ /BRANCH : CORE BANKING DATA CENTRE - 27 Jan 2025 KVBL0001192/KARTHIKEY AN M /XXXXX73572/karthickmano garan87@okhdfcbank/UPI/5 02728915102/UPI/BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 25000.0,
+            "balance": 500261.08
+        },
+        {
+            "date": "28 Jan 2025",
+            "description": "TRANSFER TO 88907001068 /IMPS COMMISSION CHARGES/502818560349// BRANCH :  ATM SERVICE BRANCH - 28 Jan 2025 ICIC0DC0099/Zepto/XXXX X  /zeptonow.bdpg@icici /UPI/914316809986/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 28 Jan 2025 KVBL0001192/NAVEENKU MAR MANOHARA/XXXXX90943/ naveensubbaiyaa@okaxis /UPI/539418379583/UPI/BR ANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 31301.0,
+            "balance": 429690.45
+        },
+        {
+            "date": "29 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 500.0,
+            "balance": 352219.6
+        },
+        {
+            "date": "29 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 3730.0,
+            "balance": 348489.6
+        },
+        {
+            "date": "30 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 12000.0,
+            "balance": 336489.6
+        },
+        {
+            "date": "30 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 613.33,
+            "balance": 335876.27
+        },
+        {
+            "date": "30 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 750.0,
+            "balance": 335126.27
+        },
+        {
+            "date": "30 Jan 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1000.0,
+            "balance": 334126.27
+        },
+        {
+            "date": "30 Jan 2025",
+            "description": "KVBL0001192/NAVEENKU MAR MANOHARA/XXXXX /naveensubbaiyaa@oksbi/U PI/539688428306/UPI/BRA NCH :  ATM SERVICE BRANCH - 30 Jan 2025 SBIN0001243/parthimohan9 3@okicici  /XXXXX /parthimohan93@okicici/UPI /503051048415/Aadhar card address  /BRANCH : ATM SERVICE BRANCH - 31 Jan 2025 TRANSFER FROM 97157001062/IMPS/P2A/50 3102657191/ /RDA remittan/REMIT/BRANCH : ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 54110.0,
+            "balance": 376736.27
+        },
+        {
+            "date": "01 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2000.0,
+            "balance": 350532.49
+        },
+        {
+            "date": "02 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1700.0,
+            "balance": 348832.49
+        },
+        {
+            "date": "03 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 5000.0,
+            "balance": 343832.49
+        },
+        {
+            "date": "03 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 903.86,
+            "balance": 342928.63
+        },
+        {
+            "date": "03 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1100.0,
+            "balance": 341828.63
+        },
+        {
+            "date": "03 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 50000.0,
+            "balance": 291828.63
+        },
+        {
+            "date": "04 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 500.0,
+            "balance": 291328.63
+        },
+        {
+            "date": "04 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2000.0,
+            "balance": 289328.63
+        },
+        {
+            "date": "04 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 3000.0,
+            "balance": 286328.63
+        },
+        {
+            "date": "04 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 3000.0,
+            "balance": 283328.63
+        },
+        {
+            "date": "04 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 7000.0,
+            "balance": 276328.63
+        },
+        {
+            "date": "04 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1000.0,
+            "balance": 275328.63
+        },
+        {
+            "date": "05 Feb 2025",
+            "description": "ICIC0DC0099/ZEPTO MARKETPLACE PRIVATE LIMI  /XXXXX /zeptomarketplaceprivatelim itedztg.rzp@i/UPI/99248087 6057/Payment from PhonePe /BRANCH :  ATM SERVICE BRANCH - 05 Feb 2025 RATN000RAPL/Amazon India  /XXXXX /amazon@rapl /UPI/503657983438/You are paying for a /BRANCH : ATM SERVICE BRANCH - 05 Feb 2025 CIUB0000708/Mr AKASH SHANMUGAM  /XXXXX /akashbim.1@axl /UPI/689759864051/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 05 Feb 2025 IDIB000S080/Mrs S UMA /XXXXX  /9952188690@axl /UPI/041243517316/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 05 Feb 2025 CIUB0000708/Mr AKASH SHANMUGAM  /XXXXX /akashbim.1@axl /UPI/071608591568/Sir daughter/BRANCH :  ATM SERVICE BRANCH - 05 Feb 2025 HDFC0000080/RAMACHA NDRAN R/XXXXX48916/ramvaishali 6@okhdfcbank /UPI/503669734559/UPI/BR ANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 708.0,
+            "balance": 249389.44
+        },
+        {
+            "date": "05 Feb 2025",
+            "description": "CNRB0000033/NIVASPRA BU K  /XXXXX /prabunivas94@oksbi/UPI/5 03634894500/Naveen marriage bala /BRANCH : ATM SERVICE BRANCH - 05 Feb 2025 HDFC0000080/RAMACHA NDRAN R/XXXXX48916/ramvaishali 6@okhdfcbank /UPI/503670802850/Gomat hi salary /BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 3000.0,
+            "balance": 228689.44
+        },
+        {
+            "date": "06 Feb 2025",
+            "description": "ICIC0DC0099/Google India Service/XXXXX /gpayrecharge@icici/UPI/50 3765842705/UPI/BRANCH : ATM SERVICE BRANCH - 06 Feb 2025 CNRB0000033/NIVASPRA BU K /XXXXX05355/prabunivas9 4@okhdfcbank /UPI/503710591951/UPI/BR ANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 1000.0,
+            "balance": 209868.06
+        },
+        {
+            "date": "06 Feb 2025",
+            "description": "TRANSFER FROM 94957000128 RTGS/FDRL/FDRLR520250 20600608559/BHUVANES/ /BRANCH :  MUMBAI FORT -",
+            "credit": 0.0,
+            "debit": 1000000.0,
+            "balance": 1209868.06
+        },
+        {
+            "date": "06 Feb 2025",
+            "description": "TRANSFER TO 88907001068 /IMPS COMMISSION CHARGES/503718426438// BRANCH :  ATM SERVICE BRANCH - 06 Feb 2025 IOBA0000767/C SARAVANAN/XXXXX /sarandeepa1977@oksbi /UPI/503712159778/amma /BRANCH :  ATM SERVICE BRANCH - 07 Feb 2025 IDIB000A131/Mr. K KARTHIKEYAN/XXXXX /geokarthikeyandk@oksbi /UPI/503853296758/shead and Eb/BRANCH :  ATM SERVICE BRANCH - 07 Feb 2025 KVBL0001192/KARTHIKEY AN M /XXXXX /karthickmanogaran87@okh dfcbank/UPI/540447584217 /shead and Eb/BRANCH : ATM SERVICE BRANCH - 07 Feb 2025 IDIB000A131/Mr K KARTHIKEYAN /XXXXX36199/geokarthikey andk@okicici/UPI/54044479 5000/return/BRANCH : ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 23000.0,
+            "balance": 924862.75
+        },
+        {
+            "date": "07 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 20000.0,
+            "balance": 904008.75
+        },
+        {
+            "date": "07 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 30000.0,
+            "balance": 874008.75
+        },
+        {
+            "date": "07 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 259.78,
+            "balance": 873748.97
+        },
+        {
+            "date": "07 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 100000.0,
+            "balance": 773748.97
+        },
+        {
+            "date": "07 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 8.85,
+            "balance": 773740.12
+        },
+        {
+            "date": "07 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1000.0,
+            "balance": 772740.12
+        },
+        {
+            "date": "08 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 40000.0,
+            "balance": 731783.34
+        },
+        {
+            "date": "08 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 8.85,
+            "balance": 731774.49
+        },
+        {
+            "date": "08 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 49796.0,
+            "balance": 681978.49
+        },
+        {
+            "date": "08 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 10000.0,
+            "balance": 671978.49
+        },
+        {
+            "date": "08 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 20.0,
+            "balance": 671958.49
+        },
+        {
+            "date": "08 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 191.0,
+            "balance": 671767.49
+        },
+        {
+            "date": "08 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2402.0,
+            "balance": 669365.49
+        },
+        {
+            "date": "08 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 20.0,
+            "balance": 669345.49
+        },
+        {
+            "date": "08 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1000.0,
+            "balance": 668345.49
+        },
+        {
+            "date": "09 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 11800.0,
+            "balance": 656545.49
+        },
+        {
+            "date": "09 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 57300.0,
+            "balance": 599245.49
+        },
+        {
+            "date": "09 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 50000.0,
+            "balance": 549245.49
+        },
+        {
+            "date": "09 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 18000.0,
+            "balance": 530125.49
+        },
+        {
+            "date": "09 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 3000.0,
+            "balance": 527125.49
+        },
+        {
+            "date": "10 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2326.0,
+            "balance": 524799.49
+        },
+        {
+            "date": "10 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 16000.0,
+            "balance": 508799.49
+        },
+        {
+            "date": "10 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 4000.0,
+            "balance": 504799.49
+        },
+        {
+            "date": "10 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1999.0,
+            "balance": 502800.49
+        },
+        {
+            "date": "10 Feb 2025",
+            "description": "HDFC0000001/ADYAR ANANDA BHAVAN SWEETS IND  /XXXXX /adyaranandabhavanswe.63 272043@hdfcbank /UPI/986257540033/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 11 Feb 2025 SBIN0001870/Sakibur Sk/XXXXX /8597615808@ybl /UPI/195637162522/Trichy site /BRANCH :  ATM SERVICE BRANCH - 11 Feb 2025 KVBL0001192/KARTHIKEY AN M /XXXXX /karthickmanogaran871@ax l/UPI/625571663778/Regist er office/BRANCH :  ATM SERVICE BRANCH - 11 Feb 2025 KVBL0001192/KARTHIKEY AN M /XXXXX73572/karthickmano garan87@okhdfcbank/UPI/5 04266622022/UPI/BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 40000.0,
+            "balance": 473022.74
+        },
+        {
+            "date": "11 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1057.0,
+            "balance": 430000.74
+        },
+        {
+            "date": "11 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 29400.0,
+            "balance": 400600.74
+        },
+        {
+            "date": "11 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 8.85,
+            "balance": 400591.89
+        },
+        {
+            "date": "11 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 510.0,
+            "balance": 400081.89
+        },
+        {
+            "date": "12 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 311.18,
+            "balance": 399770.71
+        },
+        {
+            "date": "12 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1000.0,
+            "balance": 398770.71
+        },
+        {
+            "date": "12 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 500.0,
+            "balance": 398270.71
+        },
+        {
+            "date": "12 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2500.0,
+            "balance": 395770.71
+        },
+        {
+            "date": "12 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1000.0,
+            "balance": 394770.71
+        },
+        {
+            "date": "13 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 6150.12,
+            "balance": 388620.59
+        },
+        {
+            "date": "13 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 10000.0,
+            "balance": 378620.59
+        },
+        {
+            "date": "13 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 4771.75,
+            "balance": 373848.84
+        },
+        {
+            "date": "14 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 45000.0,
+            "balance": 328848.84
+        },
+        {
+            "date": "14 Feb 2025",
+            "description": "TRANSFER TO 89634001060 Txn Amt. Charges..00/NEFT/HDFC/I DIBN52025021447182798/ GRT  /  /BRANCH : MUMBAI FORT - 14 Feb 2025 TRANSFER TO 89634001060 Txn Charges..00/NEFT/DBSS/ID IBN52025021447183107/C hit Sel/  /BRANCH : MUMBAI FORT - 14 Feb 2025 BRANCH :  TAMBARAM EAST/MERCHNT:A003280 9 ANNALAKSHMI CATERING S CHENNAI IN POS TXN SEQ NO 504515606549 TERMINAL- ID 2518436A  / - 15 Feb 2025 TRANSFER FROM 97157001062/IMPS/P2A/50 4522680241/ /RDA remittan/REMIT/BRANCH : ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 5000.41,
+            "balance": 144499.25
+        },
+        {
+            "date": "15 Feb 2025",
+            "description": "BRANCH :  TAMBARAM EAST/MERCHNT:01199381 POTHYS RETAIL PRIVATE CHENNAI IN POS TXN SEQ NO 504614305567 TERMINAL-ID PR843948  / - 15 Feb 2025 BRANCH :  TAMBARAM EAST/MERCHNT:GAMALI GA G R THANGAMALIGAI JEWE CHENNAI IN POS TXN SEQ NO 504615800054 TERMINAL- ID 63046560  / - 15 Feb 2025 BY TRANSFER TRANSFER FROM 6307198524Mobile/173961 5857/Personal/BRANCH : CORE BANKING DATA CENTRE -",
+            "credit": 0.0,
+            "debit": 150000.0,
+            "balance": 217193.76
+        },
+        {
+            "date": "16 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 800.0,
+            "balance": 153420.5
+        },
+        {
+            "date": "16 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 50500.0,
+            "balance": 102920.5
+        },
+        {
+            "date": "16 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 8.85,
+            "balance": 102911.65
+        },
+        {
+            "date": "16 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 284.99,
+            "balance": 102626.66
+        },
+        {
+            "date": "16 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 6238.0,
+            "balance": 96388.66
+        },
+        {
+            "date": "17 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2000.0,
+            "balance": 94388.66
+        },
+        {
+            "date": "17 Feb 2025",
+            "description": "SBIN0001870/Sakibur Sk/XXXXX /8597615808@ibl /UPI/502631655723/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 17 Feb 2025 YESB0PTMUPI/Jio Prepaid Recharges  /XXXXX /paytm-jiomobility@ptybl /UPI/647285506652/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 18 Feb 2025 KKBK0000958/ZEPTO/XXX XX  /zeptonow.esbz@kotak /UPI/664405617138/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 18 Feb 2025 CASH DEP/ANNA NAGAR (MADURAI)/Deposit by SELF  /BRANCH :  ANNA NAGAR (MADURAI) -",
+            "credit": 0.0,
+            "debit": 500000.0,
+            "balance": 545495.35
+        },
+        {
+            "date": "18 Feb 2025",
+            "description": "IOBA0003508/umamagesh. 2994@okicici /XXXXX /umamagesh.2994@okicici /UPI/541519853443/Gst and gfa /BRANCH :  ATM SERVICE BRANCH - 18 Feb 2025 UPI RVSL/541519853443/18022 025  /BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 5750.0,
+            "balance": 117464.35
+        },
+        {
+            "date": "18 Feb 2025",
+            "description": "IOBA0003508/JAIKUMAR K/XXXXX /7305180550@axl /UPI/930311703040/Gst and gfa /BRANCH :  ATM SERVICE BRANCH - 18 Feb 2025 UPI RVSL/930311703040/18022 025  /BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 5750.0,
+            "balance": 117464.35
+        },
+        {
+            "date": "19 Feb 2025",
+            "description": "IOBA0003508/JAIKUMAR K/XXXXX /7305180550@axl /UPI/663520520715/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 19 Feb 2025 UPI RVSL/663520520715/19022 025  /BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 5750.0,
+            "balance": 117464.35
+        },
+        {
+            "date": "19 Feb 2025",
+            "description": "UPI RVSL/541650675545/19022 025  /BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 5750.0,
+            "balance": 117464.35
+        },
+        {
+            "date": "20 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 455.58,
+            "balance": 95660.77
+        },
+        {
+            "date": "20 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1797.0,
+            "balance": 93863.77
+        },
+        {
+            "date": "20 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 10000.0,
+            "balance": 83863.77
+        },
+        {
+            "date": "20 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1000.0,
+            "balance": 82863.77
+        },
+        {
+            "date": "20 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 899.0,
+            "balance": 81964.77
+        },
+        {
+            "date": "20 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 5211.99,
+            "balance": 76752.78
+        },
+        {
+            "date": "20 Feb 2025",
+            "description": "YESB0YBLUPI/Life Style International Pvt L  /XXXXX /landmarklifestyle@ybl/UPI/ 541700275465/Payment for PINE3180 /BRANCH :  ATM SERVICE BRANCH - 20 Feb 2025 HDFC0000080/RAMACHA NDRAN R/XXXXX /7838848916@ibl /UPI/091637887296/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 20 Feb 2025 UBIN0560618/RAJESH A/XXXXX /rajeshdesigns03@okaxis /UPI/541723999382/UPI/BR ANCH :  ATM SERVICE BRANCH - 21 Feb 2025 TRANSFER FROM 97157001062/IMPS/P2A/50 5122695467/ /murugan sir/KARTHI/BRANCH : ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 98000.0,
+            "balance": 170928.03
+        },
+        {
+            "date": "21 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2265.0,
+            "balance": 168174.45
+        },
+        {
+            "date": "21 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 16000.0,
+            "balance": 152174.45
+        },
+        {
+            "date": "21 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1994.0,
+            "balance": 150180.45
+        },
+        {
+            "date": "21 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 4000.0,
+            "balance": 146180.45
+        },
+        {
+            "date": "22 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2047.86,
+            "balance": 144132.59
+        },
+        {
+            "date": "22 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 500.0,
+            "balance": 143632.59
+        },
+        {
+            "date": "22 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 3000.0,
+            "balance": 115632.59
+        },
+        {
+            "date": "22 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1221.79,
+            "balance": 114410.8
+        },
+        {
+            "date": "22 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 25000.0,
+            "balance": 89410.8
+        },
+        {
+            "date": "23 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 5109.05,
+            "balance": 84301.75
+        },
+        {
+            "date": "23 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1526.0,
+            "balance": 82775.75
+        },
+        {
+            "date": "24 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 500.0,
+            "balance": 82275.75
+        },
+        {
+            "date": "24 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 13950.0,
+            "balance": 68325.75
+        },
+        {
+            "date": "24 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1000.0,
+            "balance": 67325.75
+        },
+        {
+            "date": "25 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1295.0,
+            "balance": 66030.75
+        },
+        {
+            "date": "25 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 180.0,
+            "balance": 65850.75
+        },
+        {
+            "date": "25 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 82.0,
+            "balance": 65768.75
+        },
+        {
+            "date": "25 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 245.0,
+            "balance": 65523.75
+        },
+        {
+            "date": "25 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1160.0,
+            "balance": 59165.75
+        },
+        {
+            "date": "25 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1645.0,
+            "balance": 57520.75
+        },
+        {
+            "date": "26 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 7000.0,
+            "balance": 50520.75
+        },
+        {
+            "date": "26 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 16500.0,
+            "balance": 34020.75
+        },
+        {
+            "date": "27 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 318.34,
+            "balance": 33702.41
+        },
+        {
+            "date": "27 Feb 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 414.68,
+            "balance": 33287.73
+        },
+        {
+            "date": "27 Feb 2025",
+            "description": "ICIC0003784/JAYABALAJI B  /XXXXX /balajithelead@ibl /UPI/806420026375/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 27 Feb 2025 BY TRANSFER TRANSFER FROM 6307198524Mobile/174062 4668/Loan /BRANCH : CORE BANKING DATA CENTRE -",
+            "credit": 0.0,
+            "debit": 100000.0,
+            "balance": 123487.73
+        },
+        {
+            "date": "27 Feb 2025",
+            "description": "CIUB0000708/Mr AKASH SHANMUGAM  /XXXXX /akashbim.1@axl /UPI/803701501502/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 27 Feb 2025 CNRB0000033/RAMESH JEGATHEESAN /XXXXX /9789851451@ibl /UPI/684679777042/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 27 Feb 2025 KVBL0001192/KARTHIKEY AN M /XXXXX73572/karthickmano garan87@okhdfcbank/UPI/1 00656212449/UPI/BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 50000.0,
+            "balance": 151487.73
+        },
+        {
+            "date": "28 Feb 2025",
+            "description": "UTIB0000100/Amazon Pay /XXXXX  /amazonupi@apl /UPI/275357451064/You are paying for a /BRANCH : ATM SERVICE BRANCH - 28 Feb 2025 WITHDRAWAL TRANSFER TRANSFER TO 7620156656  PAPL- EMI/BRANCH : TAMBARAM EAST - 28 Feb 2025 CNRB0000033/RAMESH JEGATHEESAN /XXXXX /9789851451@ibl /UPI/714252917323/Upvc advance/BRANCH :  ATM SERVICE BRANCH - 28 Feb 2025 ICIC0DC0099/M S JOHN BOSCO RECREATION CLUB  /XXXXX /msjohnboscorecreationclub .eazypay@icici/UPI/505988 409135/UPI/BRANCH : ATM SERVICE BRANCH - 28 Feb 2025 SIBL0000625/PRABHAKAR AN V /XXXXX78069/prabha29mar @okicici /UPI/505900022706/UPI/BR ANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 6500.0,
+            "balance": 126995.73
+        },
+        {
+            "date": "01 Mar 2025",
+            "description": "SIBL0000625/PRABHAKAR AN V /XXXXX78069/prabha29mar @okicici /UPI/506057559094/UPI/BR ANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 5000.0,
+            "balance": 121995.73
+        },
+        {
+            "date": "01 Mar 2025",
+            "description": "TRANSFER TO 88907001068 /IMPS COMMISSION CHARGES/506015527410// BRANCH :  ATM SERVICE BRANCH - 01 Mar 2025 BY TRANSFER TRANSFER FROM 6307198524Mobile/174082 1688/Monthly Expenses /BRANCH :  CORE BANKING DATA CENTRE -",
+            "credit": 0.0,
+            "debit": 100000.0,
+            "balance": 105661.88
+        },
+        {
+            "date": "02 Mar 2025",
+            "description": "TRANSFER FROM 97157001062/IMPS/P2A/50 6107779090/ /RDA remittan/WESTE/BRANCH : ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 35000.0,
+            "balance": 112171.88
+        },
+        {
+            "date": "03 Mar 2025",
+            "description": "UTIB0000100/zeptonow/XX XXX /zeptonow.cf@axisbank /UPI/425056497713/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 04 Mar 2025 UBIN0554847/SASIDARAN B /XXXXX /sasidaransubramani@okici ci /UPI/586103806134/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 04 Mar 2025 CNRB0000033/RAMESH JEGATHEESAN /XXXXX /9789851451@ibl /UPI/746902572075/Quarry site /BRANCH :  ATM SERVICE BRANCH - 04 Mar 2025 CIUB0000708/Mr AKASH SHANMUGAM  /XXXXX /akashbim.1@ybl /UPI/612165545742/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 04 Mar 2025 BY TRANSFER TRANSFER FROM 6307198524Mobile/174107 7949/Monthly Expenses /BRANCH :  CORE BANKING DATA CENTRE -",
+            "credit": 0.0,
+            "debit": 100000.0,
+            "balance": 123021.59
+        },
+        {
+            "date": "05 Mar 2025",
+            "description": "YESB0PTMUPI/Flipkart Payments/XXXXX43726/pa ytm-56505013@ptybl /UPI/506423128300/OidPZT 2503050814PZ53 /BRANCH :  ATM SERVICE BRANCH - 05 Mar 2025 CNRB0000033/RAMESH JEGATHEESAN /XXXXX /9789851451@ibl /UPI/590570432919/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 05 Mar 2025 CIUB0000708/Mr AKASH SHANMUGAM  /XXXXX /akashbim.1@axl /UPI/879418011495/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 05 Mar 2025 IOBA0003508/umamagesh. 2994@okicici /XXXXX /umamagesh.2994@okicici /UPI/543051207351/projecti on  /BRANCH :  ATM SERVICE BRANCH - 05 Mar 2025 CNRB0000033/RAMESH JEGATHEESAN /XXXXX /9789851451@ibl /UPI/314754968114/Quarry/ BRANCH :  ATM SERVICE BRANCH - 06 Mar 2025 CNRB0000033/saravananu dhayasuriyan@okicici /XXXXX /saravananudhayasuriyan@ okicici/UPI/543191550662/ Mudichur site lift a /BRANCH :  ATM SERVICE BRANCH - 06 Mar 2025 BY TRANSFER TRANSFER FROM 6307198524Mobile/174123 3955/Monthly Expenses /BRANCH : -",
+            "credit": 0.0,
+            "debit": 100000.0,
+            "balance": 138680.59
+        },
+        {
+            "date": "06 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2000.0,
+            "balance": 136680.59
+        },
+        {
+            "date": "06 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 4000.0,
+            "balance": 132680.59
+        },
+        {
+            "date": "07 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2500.0,
+            "balance": 130180.59
+        },
+        {
+            "date": "07 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 500.0,
+            "balance": 129680.59
+        },
+        {
+            "date": "07 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 20000.0,
+            "balance": 109680.59
+        },
+        {
+            "date": "07 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2500.0,
+            "balance": 107180.59
+        },
+        {
+            "date": "07 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 550.0,
+            "balance": 106630.59
+        },
+        {
+            "date": "07 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 3500.0,
+            "balance": 103130.59
+        },
+        {
+            "date": "08 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 315.0,
+            "balance": 102815.59
+        },
+        {
+            "date": "08 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 24640.0,
+            "balance": 78175.59
+        },
+        {
+            "date": "08 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2251.8,
+            "balance": 75923.79
+        },
+        {
+            "date": "08 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 500.0,
+            "balance": 75423.79
+        },
+        {
+            "date": "09 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2686.0,
+            "balance": 72737.79
+        },
+        {
+            "date": "09 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 550.0,
+            "balance": 71687.79
+        },
+        {
+            "date": "09 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 12000.0,
+            "balance": 59687.79
+        },
+        {
+            "date": "10 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 310.17,
+            "balance": 59377.62
+        },
+        {
+            "date": "10 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2339.1,
+            "balance": 57038.52
+        },
+        {
+            "date": "10 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 190.49,
+            "balance": 56848.03
+        },
+        {
+            "date": "10 Mar 2025",
+            "description": "CIUB0000708/Mr AKASH SHANMUGAM  /XXXXX /akashbim.1@axl /UPI/031567659271/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 10 Mar 2025 TRANSFER FROM 94772000127 NEFT/SBIN/SBINN5202503 1053470360/Mr PRABHU //BRANCH :  MUMBAI FORT -",
+            "credit": 0.0,
+            "debit": 20000.0,
+            "balance": 74803.03
+        },
+        {
+            "date": "10 Mar 2025",
+            "description": "UTIB0000100/Amazon Pay /XXXXX  /amazonupi@apl /UPI/565405384008/You are paying for a /BRANCH : ATM SERVICE BRANCH - 10 Mar 2025 CASH DEP/TAMBARAM EAST /Deposit by SELF /BRANCH :  TAMBARAM EAST -",
+            "credit": 0.0,
+            "debit": 300000.0,
+            "balance": 374124.03
+        },
+        {
+            "date": "10 Mar 2025",
+            "description": "CIUB0000708/Mr AKASH SHANMUGAM  /XXXXX /akashbim.1@ybl /UPI/002660813246/Sir daughter/BRANCH :  ATM SERVICE BRANCH - 10 Mar 2025 HDFC0000080/RAMACHA NDRAN R/XXXXX48916/ramvaishali 6@okhdfcbank /UPI/101256561251/UPI/BR ANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 3000.0,
+            "balance": 362124.03
+        },
+        {
+            "date": "10 Mar 2025",
+            "description": "TRANSFER TO 88907001068 /IMPS COMMISSION CHARGES/506917443248// BRANCH :  ATM SERVICE BRANCH - 11 Mar 2025 WITHDRAWAL TRANSFER TRANSFER TO 926724080TECHPROCESS -594061535/FEDERAL BANK LIMITED/ /BRANCH : CORE BANKING DATA CENTRE - 11 Mar 2025 ICIC0DC0099/Famyo/XXXX X /famyogk.esbz@icici/UPI/50 7053144959/UPI/BRANCH : ATM SERVICE BRANCH - 11 Mar 2025 CIUB0000708/Mr AKASH SHANMUGAM  /XXXXX /akashbim.1@ybl /UPI/809936873045/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 11 Mar 2025 HDFC0000001/APPLE MEDIA SERVICES/XXXXX /appleservices.bdsi@hdfcba nk/UPI/100150938359/UPI Mandate /BRANCH :  ATM SERVICE BRANCH - 11 Mar 2025 CNRB0000033/jrameshpkt @okicici  /XXXXX /jrameshpkt@okicici/UPI/50 7096863509/trichy payment /BRANCH :  ATM SERVICE BRANCH - 11 Mar 2025 BY TRANSFER TRANSFER FROM 6307198524Mobile/174170 0599/Loan /BRANCH : CORE BANKING DATA CENTRE -",
+            "credit": 0.0,
+            "debit": 50000.0,
+            "balance": 80311.41
+        },
+        {
+            "date": "12 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 560.0,
+            "balance": 79251.41
+        },
+        {
+            "date": "12 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2704.0,
+            "balance": 76547.41
+        },
+        {
+            "date": "12 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 204.6,
+            "balance": 76342.81
+        },
+        {
+            "date": "12 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 6499.0,
+            "balance": 69843.81
+        },
+        {
+            "date": "12 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 4146.0,
+            "balance": 65697.81
+        },
+        {
+            "date": "12 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1700.0,
+            "balance": 63997.81
+        },
+        {
+            "date": "12 Mar 2025",
+            "description": "HDFC0000080/RAMACHA NDRAN R/XXXXX /ramvaishali6@okhdfcbank /UPI/204188912809/S1 /BRANCH :  ATM SERVICE BRANCH - 13 Mar 2025 KVBL0001192/KARTHIKEY AN M /XXXXX73572/karthickmano garan87@okhdfcbank/UPI/1 01389402066/payment /BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 47500.0,
+            "balance": 111237.81
+        },
+        {
+            "date": "14 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2600.0,
+            "balance": 101971.11
+        },
+        {
+            "date": "14 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 500.0,
+            "balance": 101471.11
+        },
+        {
+            "date": "14 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 15000.0,
+            "balance": 86471.11
+        },
+        {
+            "date": "14 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 32500.0,
+            "balance": 53971.11
+        },
+        {
+            "date": "14 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 8.85,
+            "balance": 53962.26
+        },
+        {
+            "date": "15 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 500.0,
+            "balance": 53462.26
+        },
+        {
+            "date": "15 Mar 2025",
+            "description": "HDFC0MERUPI/ZOMATO /XXXXX /payzomato@hdfcbank/UPI/ 323103435084/Payment from PhonePe /BRANCH : ATM SERVICE BRANCH - 15 Mar 2025 CIUB0000708/Mr AKASH SHANMUGAM  /XXXXX /akashbim.1@ybl /UPI/246983180371/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 15 Mar 2025 YESB0PTMUPI/Jio Postpaid Bill Payment /XXXXX  /paytm- 53817591@ptybl /UPI/231018746797/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 15 Mar 2025 YESB0000001/Jio Platforms Limited  /XXXXX /jioott@yesbank /UPI/692763536739/JIO20T O00023UCSID150 /BRANCH :  ATM SERVICE BRANCH - 15 Mar 2025 HDFC0MERUPI/LANSON MOTORS PRIVATE LIMITED/XXXXX /Vyapar.168685742602@hd fcbank /UPI/854450988447/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 15 Mar 2025 BY TRANSFER TRANSFER FROM 6307198524Mobile/174203 3591/Other/BRANCH : CORE BANKING DATA CENTRE -",
+            "credit": 0.0,
+            "debit": 100000.0,
+            "balance": 136683.19
+        },
+        {
+            "date": "15 Mar 2025",
+            "description": "HDFC0MERUPI/LANSON MOTORS PRIVATE LIMITED/XXXXX /Vyapar.168685742602@hd fcbank /UPI/714188075526/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 15 Mar 2025 HDFC0MERUPI/APPLE MEDIA SERVICES/XXXXX /appleservices.bdsi@hdfcba nk/UPI/100173895538/UPI Mandate /BRANCH :  ATM SERVICE BRANCH - 16 Mar 2025 TRANSFER FROM 97157001062/IMPS/P2A/50 7502971930/RDA remittan/REMITLY IN/BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 5000.49,
+            "balance": 99600.68
+        },
+        {
+            "date": "17 Mar 2025",
+            "description": "ICIC0DC0099/Zepto/XXXX X  /cf.zeptonowltd@icici /UPI/176667456966/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 17 Mar 2025 CIUB0000708/Mr AKASH SHANMUGAM  /XXXXX /akashbim.1@ybl /UPI/817841229889/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 17 Mar 2025 CASH DEP/TAMBARAM EAST /Deposit by SELF /BRANCH :  TAMBARAM EAST -",
+            "credit": 0.0,
+            "debit": 125000.0,
+            "balance": 214512.37
+        },
+        {
+            "date": "18 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 480.0,
+            "balance": 212382.58
+        },
+        {
+            "date": "18 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 174.99,
+            "balance": 212207.59
+        },
+        {
+            "date": "19 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2214.7,
+            "balance": 209992.89
+        },
+        {
+            "date": "19 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 596.0,
+            "balance": 209396.89
+        },
+        {
+            "date": "19 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 36.0,
+            "balance": 209360.89
+        },
+        {
+            "date": "19 Mar 2025",
+            "description": "CIUB0000708/Mr AKASH SHANMUGAM  /XXXXX /akashbim.1@axl /UPI/230374329223/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 19 Mar 2025 KKBK0008511/LEADS AND LEADS  /XXXXX /9884958859@ibl /UPI/855377682967/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 19 Mar 2025 UPI RVSL/855377682967/19032 025  /BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 750.0,
+            "balance": 208860.89
+        },
+        {
+            "date": "20 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 484.92,
+            "balance": 140540.12
+        },
+        {
+            "date": "20 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 199.0,
+            "balance": 140341.12
+        },
+        {
+            "date": "20 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 15809.0,
+            "balance": 124532.12
+        },
+        {
+            "date": "20 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 10500.0,
+            "balance": 114032.12
+        },
+        {
+            "date": "21 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 760.23,
+            "balance": 113271.89
+        },
+        {
+            "date": "21 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 500.0,
+            "balance": 112771.89
+        },
+        {
+            "date": "21 Mar 2025",
+            "description": "HDFC0REFUPI/ZEPTO MARKETPLACE PRIVATE LIMI /XXXXX56987/pinelabs.103 88490@hdfcbank /UPI/100206176004/REFUN D/BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 169.0,
+            "balance": 112940.89
+        },
+        {
+            "date": "21 Mar 2025",
+            "description": "AIRP0000001/Zepto/XXXX X /cf.zepto12@mairtel/UPI/85 3302385331/Payment from PhonePe /BRANCH :  ATM SERVICE BRANCH - 21 Mar 2025 AIRP0000001/Zepto/XXXX X50001/cf.zepto12@mairtel/ UPI/508012863537/Refund for UPI RRN 8 /BRANCH : ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 134.0,
+            "balance": 112716.9
+        },
+        {
+            "date": "21 Mar 2025",
+            "description": "HDFC0MERUPI/NETFLIX COM/XXXXX /netflixupi.payu@hdfcbank/ UPI/100207200906/Monthly autopay. Can /BRANCH : ATM SERVICE BRANCH - 21 Mar 2025 KVBL0001610/R SEKAR /XXXXX80169/shekarr350 @okicici/UPI/508056676193 /UPI/BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 50000.0,
+            "balance": 162517.9
+        },
+        {
+            "date": "21 Mar 2025",
+            "description": "HDFC0MERUPI/NETFLIX COM/XXXXX /netflixupi.payu@hdfcbank/ UPI/100207200906/Monthly autopay. Can /BRANCH : ATM SERVICE BRANCH - 21 Mar 2025 KVBL0001610/R SEKAR /XXXXX80169/shekarr350 @okicici/UPI/508056676193 /UPI/BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 1000.0,
+            "balance": 159492.95
+        },
+        {
+            "date": "22 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 739.42,
+            "balance": 158753.53
+        },
+        {
+            "date": "22 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 500.0,
+            "balance": 158253.53
+        },
+        {
+            "date": "22 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 600.0,
+            "balance": 157653.53
+        },
+        {
+            "date": "22 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 8500.0,
+            "balance": 149153.53
+        },
+        {
+            "date": "22 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 50.0,
+            "balance": 149103.53
+        },
+        {
+            "date": "23 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1688.77,
+            "balance": 143614.76
+        },
+        {
+            "date": "23 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2447.0,
+            "balance": 141167.76
+        },
+        {
+            "date": "23 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 500.0,
+            "balance": 140667.76
+        },
+        {
+            "date": "23 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1599.0,
+            "balance": 139068.76
+        },
+        {
+            "date": "23 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 3407.6,
+            "balance": 135661.16
+        },
+        {
+            "date": "23 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2061.0,
+            "balance": 133600.16
+        },
+        {
+            "date": "23 Mar 2025",
+            "description": "UTIB0000100/Amazon Pay Groceries/XXXXX /amazonpaygrocery@apl /UPI/544841896849/You are paying for a /BRANCH : ATM SERVICE BRANCH - 23 Mar 2025 UTIB0AXLUPI/Meesho /XXXXX  /MEESHO@axl /UPI/552249556345/UPI Intent  /BRANCH :  ATM SERVICE BRANCH - 23 Mar 2025 UTIB0AXLUPI/Meesho /XXXXX  /MEESHO@axl /UPI/182725549934/UPI Intent  /BRANCH :  ATM SERVICE BRANCH - 23 Mar 2025 WITHDRAWAL TRANSFER TRANSFER TO 782304928Mobile/4185080 200483494/  /BRANCH : CORE BANKING DATA CENTRE - 24 Mar 2025 CIUB0000708/Mr AKASH SHANMUGAM  /XXXXX /akashbim.1@ibl /UPI/812245039747/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 24 Mar 2025 KVBL0001192/KARTHIKEY AN M /XXXXX /karthickmanogaran87@okh dfcbank/UPI/508395041964 /UPI/BRANCH :  ATM SERVICE BRANCH - 25 Mar 2025 TRANSFER FROM 97157001062 /IMPS/P2A/508412787649/ /Test/DWARKAMAI MI /BRANCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 100.0,
+            "balance": 61567.16
+        },
+        {
+            "date": "26 Mar 2025",
+            "description": "ICIC0DC0099/Zepto/XXXX X  /cf.zeptonowltd@icici /UPI/417543764632/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 26 Mar 2025 CNRB0000033/RAMESH JEGATHEESAN /XXXXX /9789851451@ibl /UPI/189212515117/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 26 Mar 2025 BY TRANSFER TRANSFER FROM 6307198524Mobile/174298 2797/Monthly Expenses /BRANCH :  CORE BANKING DATA CENTRE -",
+            "credit": 0.0,
+            "debit": 100000.0,
+            "balance": 104311.37
+        },
+        {
+            "date": "27 Mar 2025",
+            "description": "TRANSFER FROM 97157001062 /IMPS/P2A/508610429836/ /site payment/DWARKAMAI/BRA NCH :  ATM SERVICE BRANCH -",
+            "credit": 0.0,
+            "debit": 500000.0,
+            "balance": 563811.37
+        },
+        {
+            "date": "28 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 7700.0,
+            "balance": 433303.11
+        },
+        {
+            "date": "28 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 15548.0,
+            "balance": 417755.11
+        },
+        {
+            "date": "29 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 2929.0,
+            "balance": 414826.11
+        },
+        {
+            "date": "29 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 280.0,
+            "balance": 414546.11
+        },
+        {
+            "date": "30 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 263.0,
+            "balance": 414283.11
+        },
+        {
+            "date": "30 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 263.0,
+            "balance": 414020.11
+        },
+        {
+            "date": "30 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 665.54,
+            "balance": 411229.57
+        },
+        {
+            "date": "31 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 15000.0,
+            "balance": 396229.57
+        },
+        {
+            "date": "31 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1070.0,
+            "balance": 395159.57
+        },
+        {
+            "date": "31 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 1235.0,
+            "balance": 393924.57
+        },
+        {
+            "date": "31 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 399.0,
+            "balance": 393525.57
+        },
+        {
+            "date": "31 Mar 2025",
+            "description": "",
+            "credit": 0.0,
+            "debit": 25000.0,
+            "balance": 368525.57
+        },
+        {
+            "date": "31 Mar 2025",
+            "description": "TRANSFER TO 88907001068 /IMPS COMMISSION CHARGES/509016404823// BRANCH :  ATM SERVICE BRANCH - 31 Mar 2025 CIUB0000708/Mr AKASH SHANMUGAM  /XXXXX /akashbim.1@ybl /UPI/792730575603/Payme nt from PhonePe /BRANCH :  ATM SERVICE BRANCH - 31 Mar 2025 CREDIT INTEREST -",
+            "credit": 0.0,
+            "debit": 2374.0,
+            "balance": 370394.26
+        }
+    ],
+    "summary": {
+        "total_credit": 0.0,
+        "total_debit": 29129216.54,
+        "transaction_count": 618,
+        "final_balance": 370394.26
+    }
+}

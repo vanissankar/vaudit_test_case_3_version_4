@@ -1,0 +1,28 @@
+# Universal Bank Statement Extractor: Extraction and Output Libraries
+
+1. PyMuPDF (`fitz`)
+   - **PDF parsing and layout extraction**.
+   - Extracts words with exact `(x0, y0, x1, y1)` coordinates from PDF pages.
+   - This spatial information is essential for detecting table columns, boundaries, and metadata fields.
+
+2. Python `re` (Standard Library)
+   - **Pattern matching and extraction**.
+   - Used for date detection, amount cleaning, account number and IFSC extraction, and parsing key-value metadata.
+
+3. `pandas`
+   - **Data organization and summary generation**.
+   - Converts parsed transactions into structured table form, sorts by date, and calculates totals.
+   - Prepares the cleaned dataset for export.
+
+4. `XlsxWriter`
+   - **Excel report generation**.
+   - Produces formatted `.xlsx` files with metadata rows and transaction tables.
+   - Supports professional-looking export formatting for reports.
+
+5. `openpyxl`
+   - **Excel compatibility support**.
+   - Ensures pandas-generated workbooks can be written and opened reliably by spreadsheet applications.
+
+6. `json` (Standard Library)
+   - **Output serialization**.
+   - Writes final account-level JSON files containing metadata, transactions, and summary totals.

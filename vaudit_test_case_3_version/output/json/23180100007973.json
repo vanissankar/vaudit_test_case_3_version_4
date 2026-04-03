@@ -1,0 +1,369 @@
+{
+    "metadata": {
+        "Bank Name": "Federal Bank",
+        "Account Holder Name": "Chennai/Mogappair",
+        "Account Number": "23180100007973",
+        "page_count": 3,
+        "source_files": [
+            "BBWPB4137K-BANK STATEMENT - FEDERAL BANK.pdf"
+        ]
+    },
+    "transactions": [
+        {
+            "date": "15-MAY-2024",
+            "description": "Rec: TFR BHUVANESWARI SUBRAMANIAN",
+            "credit": 0.0,
+            "debit": 51835.0,
+            "balance": 110062.0
+        },
+        {
+            "date": "25-MAY-2024",
+            "description": "NFT/Bhuvaneswari Su FT /IDIBH24146101925/INDIAN",
+            "credit": 55000.0,
+            "debit": 0.0,
+            "balance": 165062.0
+        },
+        {
+            "date": "15-JUN-2024",
+            "description": "Rec: TFR BHUVANESWARI SUBRAMANIAN",
+            "credit": 0.0,
+            "debit": 51835.0,
+            "balance": 113227.0
+        },
+        {
+            "date": "29-JUN-2024",
+            "description": "SBINT:29-03-2024 to 28-06-2024 SBINT []",
+            "credit": 1209.0,
+            "debit": 0.0,
+            "balance": 114436.0
+        },
+        {
+            "date": "15-JUL-2024",
+            "description": "Rec: TFR BHUVANESWARI SUBRAMANIAN",
+            "credit": 0.0,
+            "debit": 51835.0,
+            "balance": 62601.0
+        },
+        {
+            "date": "27-JUL-2024",
+            "description": "IMPS/IFI/ TFR /Bhuvaneswari Subramanian/",
+            "credit": 100000.0,
+            "debit": 0.0,
+            "balance": 162601.0
+        },
+        {
+            "date": "15-AUG-2024",
+            "description": "Rec: TFR BHUVANESWARI SUBRAMANIAN",
+            "credit": 0.0,
+            "debit": 51835.0,
+            "balance": 110766.0
+        },
+        {
+            "date": "09-SEP-2024",
+            "description": ": LoanDisbursement TFR",
+            "credit": 1245315.0,
+            "debit": 0.0,
+            "balance": 1356081.0
+        },
+        {
+            "date": "09-SEP-2024",
+            "description": "RTG/BHUVANE FT /FDRLR52024090900675327/INDIAN",
+            "credit": 0.0,
+            "debit": 1100000.0,
+            "balance": 256081.0
+        },
+        {
+            "date": "09-SEP-2024",
+            "description": "for RTGS Customer Payment : TFR FDRLR5202409090",
+            "credit": 0.0,
+            "debit": 53.0,
+            "balance": 256028.0
+        },
+        {
+            "date": "15-SEP-2024",
+            "description": "Rec: TFR BHUVANESWARI SUBRAMANIAN",
+            "credit": 0.0,
+            "debit": 51835.0,
+            "balance": 204193.0
+        },
+        {
+            "date": "29-SEP-2024",
+            "description": "SBINT:29-06-2024 to 28-09-2024 SBINT []",
+            "credit": 1055.0,
+            "debit": 0.0,
+            "balance": 205248.0
+        },
+        {
+            "date": "09-OCT-2024",
+            "description": "Rec: TFR BHUVANESWARI SUBRAMANIAN",
+            "credit": 0.0,
+            "debit": 10597.0,
+            "balance": 194651.0
+        },
+        {
+            "date": "15-OCT-2024",
+            "description": "Rec: TFR BHUVANESWARI SUBRAMANIAN",
+            "credit": 0.0,
+            "debit": 51835.0,
+            "balance": 142816.0
+        },
+        {
+            "date": "07-NOV-2024",
+            "description": ": LoanDisbursement TFR Federal Bank Ltd. Corporate Office: Federal Towers, Ph:0484 2630996",
+            "credit": 1549416.0,
+            "debit": 0.0,
+            "balance": 1692232.0
+        },
+        {
+            "date": "07-NOV-2024",
+            "description": "PAYOFF loan A/C 23186400032553 TFR S98763352",
+            "credit": 0.0,
+            "debit": 1258572.0,
+            "balance": 433660.0
+        },
+        {
+            "date": "07-NOV-2024",
+            "description": "RTG/BHUVANE /FDRLR52024110700948757/INDIAN FT S99730916",
+            "credit": 0.0,
+            "debit": 200000.0,
+            "balance": 233660.0
+        },
+        {
+            "date": "07-NOV-2024",
+            "description": "Charges for RTGS Customer Payment : FDRLR5202411070 TFR S99730916",
+            "credit": 0.0,
+            "debit": 24.0,
+            "balance": 233636.0
+        },
+        {
+            "date": "15-NOV-2024",
+            "description": "Loan Rec:23187400001374 BHUVANESWARI SUBRAMANIAN TFR S9072728",
+            "credit": 0.0,
+            "debit": 51835.0,
+            "balance": 181801.0
+        },
+        {
+            "date": "16-NOV-2024",
+            "description": "23606400009319: LoanDisbursement TFR FB48897",
+            "credit": 0.0,
+            "debit": 2631214.0,
+            "balance": 2813015.0
+        },
+        {
+            "date": "16-NOV-2024",
+            "description": "SELF CASH FB58976",
+            "credit": 0.0,
+            "debit": 2600000.0,
+            "balance": 213015.0
+        },
+        {
+            "date": "16-NOV-2024",
+            "description": "TDS ON CASH TRAN - 23180100007973 - 16-11-2024 TFR FB58977",
+            "credit": 0.0,
+            "debit": 12000.0,
+            "balance": 201015.0
+        },
+        {
+            "date": "25-NOV-2024",
+            "description": "23606400009533: LoanDisbursement TFR FB163603",
+            "credit": 0.0,
+            "debit": 901433.0,
+            "balance": 1102448.0
+        },
+        {
+            "date": "25-NOV-2024",
+            "description": "CASH CASH FB164328",
+            "credit": 0.0,
+            "debit": 900000.0,
+            "balance": 202448.0
+        },
+        {
+            "date": "25-NOV-2024",
+            "description": "TDS ON CASH TRAN - 23180100007973 - 25-11-2024 TFR FB164330",
+            "credit": 0.0,
+            "debit": 18000.0,
+            "balance": 184448.0
+        },
+        {
+            "date": "07-DEC-2024",
+            "description": "Loan Rec:23606400009129 BHUVANESWARI SUBRAMANIAN TFR S92649172",
+            "credit": 0.0,
+            "debit": 13185.0,
+            "balance": 171263.0
+        },
+        {
+            "date": "15-DEC-2024",
+            "description": "Loan Rec:23187400001374 BHUVANESWARI SUBRAMANIAN TFR S98008821",
+            "credit": 0.0,
+            "debit": 51835.0,
+            "balance": 119428.0
+        },
+        {
+            "date": "16-DEC-2024",
+            "description": "Loan Rec:23606400009319 BHUVANESWARI SUBRAMANIAN TFR S8780337",
+            "credit": 0.0,
+            "debit": 22391.0,
+            "balance": 97037.0
+        },
+        {
+            "date": "25-DEC-2024",
+            "description": "Loan Rec:23606400009533 BHUVANESWARI SUBRAMANIAN TFR S23251797",
+            "credit": 0.0,
+            "debit": 7671.0,
+            "balance": 89366.0
+        },
+        {
+            "date": "29-DEC-2024",
+            "description": "28-DEC-2024 SBINT:29-09-2024 to 28-12-2024 [23180100007973] SBINT S63634854",
+            "credit": 0.0,
+            "debit": 1257.0,
+            "balance": 90623.0
+        },
+        {
+            "date": "06-JAN-2025",
+            "description": "FT IMPS/IFI/500607508693 /Bhuvaneswari Federal/Car TFR S72990050",
+            "credit": 0.0,
+            "debit": 100000.0,
+            "balance": 190623.0
+        },
+        {
+            "date": "07-JAN-2025",
+            "description": "Loan Rec:23606400009129 BHUVANESWARI SUBRAMANIAN TFR S98374703",
+            "credit": 0.0,
+            "debit": 13185.0,
+            "balance": 177438.0
+        },
+        {
+            "date": "13-JAN-2025",
+            "description": "CASH:SELF CASH FB152303",
+            "credit": 0.0,
+            "debit": 900000.0,
+            "balance": 1077438.0
+        },
+        {
+            "date": "13-JAN-2025",
+            "description": "PAYOFF loan A/C 23606400009533 TFR S76393979",
+            "credit": 0.0,
+            "debit": 908554.0,
+            "balance": 168884.0
+        },
+        {
+            "date": "15-JAN-2025",
+            "description": "Loan Rec:23187400001374 BHUVANESWARI SUBRAMANIAN TFR S8962837",
+            "credit": 0.0,
+            "debit": 51835.0,
+            "balance": 117049.0
+        },
+        {
+            "date": "16-JAN-2025",
+            "description": "Loan Rec:23606400009319 BHUVANESWARI SUBRAMANIAN TFR S19636630",
+            "credit": 0.0,
+            "debit": 22391.0,
+            "balance": 94658.0
+        },
+        {
+            "date": "23-JAN-2025",
+            "description": "23606400010606: LoanDisbursement TFR FB79781",
+            "credit": 0.0,
+            "debit": 472602.0,
+            "balance": 567260.0
+        },
+        {
+            "date": "23-JAN-2025",
+            "description": "RTG/BHUVANE /FDRLR52025012300709395/INDIAN FT S7413071",
+            "credit": 0.0,
+            "debit": 450000.0,
+            "balance": 117260.0
+        },
+        {
+            "date": "23-JAN-2025",
+            "description": "Charges for RTGS Customer Payment : FDRLR5202501230 TFR S7413071",
+            "credit": 0.0,
+            "debit": 24.0,
+            "balance": 117236.0
+        },
+        {
+            "date": "06-FEB-2025",
+            "description": "23606400010705: LoanDisbursement TFR FB134248",
+            "credit": 0.0,
+            "debit": 1495575.0,
+            "balance": 1612811.0
+        },
+        {
+            "date": "06-FEB-2025",
+            "description": "SELF CASH FB135738",
+            "credit": 0.0,
+            "debit": 350000.0,
+            "balance": 1262811.0
+        },
+        {
+            "date": "06-FEB-2025",
+            "description": "TDS ON CASH TRAN - 23180100007973 - 06-02-2025 TFR FB135741",
+            "credit": 0.0,
+            "debit": 7000.0,
+            "balance": 1255811.0
+        },
+        {
+            "date": "06-FEB-2025",
+            "description": "RTG/BHUVANE /FDRLR52025020600608559/INDIAN FT S99421309",
+            "credit": 0.0,
+            "debit": 1000000.0,
+            "balance": 255811.0
+        },
+        {
+            "date": "06-FEB-2025",
+            "description": "Charges for RTGS Customer Payment : FDRLR5202502060 TFR S99421309",
+            "credit": 0.0,
+            "debit": 53.0,
+            "balance": 255758.0
+        },
+        {
+            "date": "07-FEB-2025",
+            "description": "Loan Rec:23606400009129 BHUVANESWARI SUBRAMANIAN TFR S18490022",
+            "credit": 0.0,
+            "debit": 13185.0,
+            "balance": 242573.0
+        },
+        {
+            "date": "15-FEB-2025",
+            "description": "Loan Rec:23187400001374 BHUVANESWARI SUBRAMANIAN TFR S28744201",
+            "credit": 0.0,
+            "debit": 51555.0,
+            "balance": 191018.0
+        },
+        {
+            "date": "16-FEB-2025",
+            "description": "Loan Rec:23606400009319 BHUVANESWARI SUBRAMANIAN TFR S40869190",
+            "credit": 0.0,
+            "debit": 22391.0,
+            "balance": 168627.0
+        },
+        {
+            "date": "23-FEB-2025",
+            "description": "Loan Rec:23606400010606 BHUVANESWARI SUBRAMANIAN TFR S32593303",
+            "credit": 0.0,
+            "debit": 4151.0,
+            "balance": 164476.0
+        },
+        {
+            "date": "27-FEB-2025",
+            "description": "TFR:SHRI SAIRAM FOUNDATION TFR FB83883",
+            "credit": 0.0,
+            "debit": 20000.0,
+            "balance": 144476.0
+        },
+        {
+            "date": "06-MAR-2025",
+            "description": "Loan Rec:23606400010705 BHUVANESWARI SUBRAMANIAN TFR S91788494",
+            "credit": 0.0,
+            "debit": 11906.0,
+            "balance": 132570.0
+        }
+    ],
+    "summary": {
+        "total_credit": 2951995.0,
+        "total_debit": 15985484.0,
+        "transaction_count": 50,
+        "final_balance": 132570.0
+    }
+}
